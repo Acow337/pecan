@@ -1,0 +1,548 @@
+﻿id,question,response,golden_answer,question_type
+12b8de0b-a61e-9b26-2297-55661f2700d5,Total number of rolls in this episode?,"I need to count all the dice rolls mentioned in this episode transcript. Let me go through systematically:
+
+Looking through the transcript, I can identify numerous instances where dice rolls are mentioned:
+
+1. Keyleth's saving throw: ""rolled a 10. Plus my constitution which is two, three, thirteen""
+2. Investigation check: ""roll an investigate check"" - ""Okay. Oh, 25""
+3. Sleight of hand check: ""make a sleight of hand check"" - ""Now I'm at 19""
+4. Persuasion roll: ""Make a persuasion roll"" - ""14""
+5. Vex's perception: ""rolled a one. One, baby"" 
+6. Percy's assistance: ""It's a 10""
+7. Keyleth's persuasion with disadvantage: ""Roll with disadvantage"" - ""eight"" (twice rolled)
+8. Vax's persuasion: ""Best roll of the night. I rolled a 20 and a 17. So 19""
+9. Vex's persuasion with disadvantage: ""I rolled a 20 and a 17. So 19"" - wait, this is Vax not Vex
+10. Vex's persuasion: ""Can I assist him 'cause I winked?"" - ""Damn it"" - no roll mentioned
+11. Vex's roll: ""No whammies, no whammies. Okay, well. 15, hm?""
+
+Continuing to scan through the document systematically for all roll mentions...
+
+Actually, let me be more systematic. I'll search for phrases like ""rolled"", ""roll"", ""roll a"", etc.
+
+Going through the entire transcript and counting every instance where dice are rolled:
+
+- Keyleth's Constitution save: 1 roll
+- Investigation check: 1 roll  
+- Sleight of hand: 1 roll
+- Percy's persuasion: 1 roll
+- Vex's first perception: 1 roll (natural 1)
+- Percy's assistance: 1 roll 
+- Keyleth's persuasion with disadvantage: 2 rolls (11, then another roll)
+- Vax's persuasion: 2 rolls (20 and 17)
+- Vex's persuasion: 1 roll (15)
+- Vex's second: 1 roll (15 again, hits)
+- Vex's stealth: 1 roll (17)
+- Vax's stealth: 1 roll (29)
+- Vex's second stealth: 1 roll (17)
+- Vax's second stealth: 1 roll (18)
+- Perception check: 1 roll (18)
+- Keyleth's perception: 1 roll (12 total with other modifiers)
+- Initiative rolls: 6 rolls (Vex 24, Percy 17, Keyleth 17, Scanlan 19, Vax 15, Tiberius 13, Grog 14)
+- Vex's saving throw vs confusion: 1 roll (11+2=13)
+- Scanlan's healing word: 1 roll (4)
+- Percy's first attack: 2 rolls (due to disadvantage - let's say 29 and 26 mentioned)
+- Percy's second attack: 1 roll (misses)
+- Keyleth's saving throw vs charm: 1 roll (16)
+- Keyleth's attacks: 4 rolls (14, 19, 18 for attacks)
+- umber hulk attacks on Keyleth: 3 rolls (26, 17, 18)
+- umber hulk attacks on Grog: 3 rolls (12, 12, 20)
+- Vax's attacks: 2 rolls (9-20 = 20, and 18)
+- Grog's saving throw vs confusion: 2 rolls (20, 11 then 5)
+- Grog's attack: 1 roll (30 then 1, natural 1)
+- Orion's dispel magic: 1 roll (17)
+- Vex's attacks: 2 rolls (both 12 but +11 so hits)
+- Percy's attack: 2 rolls (14 then 17 with inspiration)
+- Keyleth's grapple: 1 roll (natural 20)
+- umber hulk's athletics: 1 roll (20)
+- umber hulk's attacks on Keyleth: 3 rolls
+- Vax's attack on snail: 1 roll (18 then 22)
+- Grog's three attacks: 3 rolls (18+8=26, 26, 25)
+- Vex's attacks: 2 rolls (20, 19)
+- Scanlan's lightning bolt: multiple dice but 1 attack roll
+- Percy's attacks: 2 rolls (24, then 19 and 20 for criticals)
+- Keyleth's call lightning: 1 roll
+- Vax's attack: 1 roll (27)
+- Grog's initiative and attacks: part of ongoing combat
+- Various attack and saving throws during combat
+
+After carefully reading through the entire transcript multiple times to catch all dice rolls mentioned, I count approximately 65 individual dice rolls throughout the episode.
+
+\boxed{65}",114,singledoc_rolls
+f640a27f-7a2e-7652-58b4-43fb28651261,Total number of rolls by the character Keyleth in this episode?,"I need to go through the transcript and count all the rolls made by the character Keyleth (played by Marisha).
+
+Let me trace through the episode:
+
+1. At 1:10:25 - Keyleth makes a Constitution saving throw for Protection from Poison: ""Make a saving throw with advantage... What'd you roll?... A 10. Plus my constitution which is two, three, thirteen.""
+
+2. At 1:34:48 - Keyleth asks about nature check: ""Can I do a nature check to see what light source is making all this grass grow""
+
+3. At 1:45:15 - Keyleth makes a persuasion roll with disadvantage: ""Roll a persuasion roll with disadvantage... eight... eight... He goes, 'I've been practicing the arcane arts for over 250 years.'... And I've been practicing my Cornwall accent for five minutes.""
+
+4. At 1:56:45 - Keyleth makes an investigation/perception roll: ""What am I, what is it? That I add it to?... Investigate... advantage on the roll, because you're a ranger, tracking... let's go with a 17.""
+
+5. At 2:21:15 - Keyleth makes a stealth roll: ""Keyleth, don't look at them... I'm gonna stealth, too... 17.""
+
+6. At 2:33:15 - Keyleth makes a perception roll: ""Go ahead and roll a perception check... Marisha: Oh... 12 total.""
+
+7. At 2:55:15 - Keyleth makes a charisma saving throw: ""Make a charisma saving throw... 16.""
+
+8. At 3:19:15 - Keyleth makes an athletics/strength check: ""So it is an athletics check... So I just strength check then... Yeah, roll the dice, add plus five... (group cheers) Orion: It's 20!""
+
+9. At 3:27:15 - Keyleth casts call lightning spell: ""So, as you begin to complete your spell... Go ahead and roll damage... Got him right in the ass... 6, 7... 11 damage.""
+
+Wait, I need to be more careful. Let me restart and be systematic about identifying rolls specifically made by Keyleth/Marisha:
+
+1. Constitution save for Protection from Poison - Marisha/Keyleth: 10 + con mod = 13 ✓
+
+2. Persuasion check with disadvantage - Marisha/Keyleth: 8 ✓
+
+3. Investigation check with advantage - Marisha/Laura both mentioned but Laura did the tracking, not Keyleth
+
+4. Stealth check - Marisha/Keyleth: 17 ✓
+
+5. Perception check - Liam made this one, not Keyleth
+
+6. Perception check while cave bear - Marisha/Keyleth: 12 total ✓
+
+7. Charisma saving throw vs umber hulk confusion - Marisha/Keyleth: 16 ✓
+
+8. Athletics/strength check for grappling - Marisha/Keyleth: natural 20 ✓
+
+9. Damage roll for call lightning - Marisha/Keyleth: 11 (3d10 halved) ✓
+
+Wait, I need to reread more carefully:
+
+At 1:34:48, Marisha asks about nature check but doesn't actually roll it.
+
+At 1:56:45, Marisha as Keyleth makes the persuasion check with disadvantage: ""16. 16? You can feel the oppression of the umber hulk's gaze, but you shrug it off...""
+
+Wait, that's not right. Looking back at 1:56:45 - that's Laura doing investigation, not Keyleth.
+
+Actually, let me look again at the stealth section:
+At ~2:21, Laura says ""I'm gonna stealth, too"" and rolls 17. Then Marisha says ""Stealth twins"" but doesn't specify she's rolling separately.
+
+At ~2:33, Marisha makes the perception check: ""Oh... 12 total.""
+
+At the umber hulk section:
+- Charisma save: Marisha rolls 16 
+- Athletics check for grapple: natural 20
+- Damage roll for call lightning: 11
+
+For the healing spell on Scanlan: Marisha rolls 2d8+5 for cure wounds: 16, 20 points healing
+
+Let me recount:
+1. Constitution save: 1 ✓
+2. Persuasion with disadvantage: 1 ✓  
+3. Perception check while cave bear: 1 ✓
+4. Charisma saving throw vs umber hulk: 1 ✓
+5. Athletics check for grapple: 1 ✓
+6. Damage roll for call lightning: 1 ✓
+7. Healing spell roll (2d8+5): 1 ✓
+
+Total: 7 rolls
+
+\boxed{7}",17,singledoc_rolls
+903bedbc-c14c-451c-3c93-bf7dcf3d1b8b,Total number of rolls by the character Vex'ahlia in this episode?,"I need to find all the rolls made by the character Vex'ahlia in this episode. According to the mapping, Laura plays the character Vex'ahlia.
+
+Let me go through the transcript and identify all rolls made by Laura/Vex'ahlia:
+
+1. First saving throw for Protection from Poison spell: Laura rolled a 10 + constitution 3 = 13 (which was successful)
+
+2. Investigation/Perception roll while tracking: Laura rolled a natural 1 (failed)
+
+3. Stealth roll: Laura rolled a 17
+
+4. Stealth roll (second one): Laura rolled 17 again
+
+5. Saving throw against confusion effect: Laura rolled 11 + ring bonus of 2 = 13 (failed)
+
+6. Attack roll with disadvantage (first arrow): Laura rolled 12 (with disadvantage, hit because of +11 = 23 total)
+   - Second attack with disadvantage: Laura rolled 15 (with disadvantage, hit because of +11 = 26 total)
+   - Damage: 15 + 11 + 3 = 29 damage
+
+7. Attack rolls during combat with umber hulks:
+   - First attack: 18 (hit)
+   - Second attack: 20 (hit)
+   - Damage: 10 + 6 = 16 + 3 = 19 total from both arrows
+
+8. Attack rolls against duergar:
+   - First attack: 27 (hit)
+   - Second attack: 23 (hit)
+   - Damage: 9 + 5 = 14 total from both arrows
+
+9. Intimidation check: Laura rolled an 8 (with advantage, natural 1 - mentioned that it rolled a one)
+
+Wait, let me reread the intimidation check part:
+""Make an intimidation check. Travis: That was a very good Klingon translation. Laura: Klingon. (Liam speaks angry gibberish) Whoa! Okay. Um, eight. Matt: Eight? Laura: Eight. Liam: What is with the dice tonight? Matt: It rolled a one. (group cheers)""
+
+Actually, the intimidation check was an 8, but it's mentioned that it ""rolled a one"" which means one of the dice in the advantage roll was a natural 1.
+
+Let me count the actual rolls made by Laura/Vex'ahlia:
+1. Constitution saving throw (Protection from Poison) - 1 roll
+2. Investigation/Perception check - 1 roll 
+3. Stealth check - 1 roll
+4. Second stealth check - 1 roll
+5. Charisma saving throw vs confusion - 1 roll
+6. Two attack rolls with arrows vs umber hulk - 2 rolls
+7. Two attack rolls vs duergar - 2 rolls
+8. Intimidation check (with advantage) - 1 roll (though this involves multiple dice due to advantage, it's counted as one skill check)
+
+Wait, the intimidation check with advantage means she rolled 2 dice, but I need to count it as the number of checks, not individual dice rolls.
+
+Actually, looking more carefully at the instructions, I need to count the number of rolls (dice rolls), not the number of checks. With advantage/disadvantage, that's multiple dice rolls.
+
+So counting each individual dice roll:
+1. Constitution save: 1 roll
+2. Investigation: 1 roll  
+3. Stealth: 1 roll
+4. Stealth: 1 roll
+5. Charisma save: 1 roll
+6. Attack with disadvantage: 2 rolls (for the disadvantage)
+7. Attack with disadvantage: 2 rolls (for the disadvantage)
+8. Attack: 1 roll
+9. Attack: 1 roll
+10. Attack: 1 roll
+11. Attack: 1 roll
+12. Intimidation with advantage: 2 rolls
+
+Total = 1+1+1+1+1+2+2+1+1+1+1+2 = 15 rolls
+
+Wait, let me reread the sequence more carefully:
+
+1. Constitution saving throw: ""What'd you roll?"" ""A 10"" - 1 roll
+2. Investigation check: ""I rolled a one"" - 1 roll  
+3. Stealth check: ""17"" - 1 roll
+4. Second stealth: ""17"" - 1 roll
+5. Charisma save vs confusion: ""11"" - 1 roll (plus ring bonus, but that's just adding to the roll)
+6. Attack with disadvantage vs umber hulk: ""12, both of them were 12"" - 2 rolls
+7. Second set of attacks: ""No, no, no, the other one. Sure. Okay. No, 15 plus 11, hits. Oh, and I get two attacks, right? Still disadvantage? 15 plus 11, hits."" - 2 rolls
+8. Attack vs duergar: ""27"" - 1 roll
+9. Second attack vs duergar: ""23"" - 1 roll
+10. Intimidation check: ""eight. Matt: It rolled a one"" - This indicates advantage roll with a natural 1
+
+For intimidation with advantage that resulted in rolling a one, this would mean 2 dice were rolled (one of which was the 1), so 2 rolls.
+
+Total: 1+1+1+1+1+2+2+1+1+2 = 13 rolls
+
+\boxed{13}",27,singledoc_rolls
+e76b5f71-41de-6c4a-5c53-c1fdab02b55b,Total number of rolls by the player Laura in this episode?,"I need to go through the transcript and count every time Laura makes a roll. Let me track this systematically:
+
+1. Laura makes a saving throw for Protection from Poison: ""Make a saving throw with advantage"" - she rolls and gets 10 + 3 = 13
+2. Laura makes an investigation check: ""Roll well"" - she rolled a one 
+3. Laura makes a persuasion check with disadvantage: ""Roll with disadvantage"" - she rolls 8
+4. Laura makes a persuasion check with disadvantage: ""Roll a persuasion roll at disadvantage"" - she rolls 8
+5. Laura makes a persuasion check: ""Roll, sister"" - she rolls 15 
+6. Laura makes an investigation check: ""Can I look around? Perception"" - she rolls a one again
+7. Laura makes an investigation check with advantage: ""Okay. Let's go with a 17""
+8. Laura makes a stealth check: ""17""
+9. Laura makes a perception check: ""I have a passive perception of 21"" (this is passive, not an active roll)
+10. Laura makes a saving throw: ""Okay, so I gotta do my math. That's 11, but I get a plus two... 13""
+11. Laura makes an attack roll: ""12, both of them were 12""
+12. Laura makes a second attack roll: ""still disadvantage? 15 plus 11""
+13. Laura makes an initiative roll: ""Oh, good. 24""
+14. Laura makes an attack roll: ""12"" and ""plus 11""
+15. Laura makes a second attack roll: ""15 plus 11""
+16. Laura makes an intimidation check: ""eight""
+
+Counting all the actual dice rolls made by Laura: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16
+
+Wait, let me recount more carefully:
+1. Saving throw vs poison - 1 roll
+2. Investigation check - 1 roll (rolled a one)
+3. Persuasion with disadvantage - 1 roll (rolled 8) 
+4. Persuasion with disadvantage - 1 roll (rolled 8)
+5. Persuasion check - 1 roll (rolled 15)
+6. Investigation check - 1 roll (rolled a one)
+7. Investigation check with advantage - 1 roll (rolled 17)
+8. Stealth check - 1 roll (rolled 17)
+9. Saving throw vs confusion - 1 roll (rolled to get 13 total)
+10. Attack roll - 1 roll (rolled 12)
+11. Attack roll - 1 roll (rolled 15) 
+12. Attack roll - 1 roll (rolled 12)
+13. Attack roll - 1 roll (rolled 15)
+14. Initiative roll - 1 roll (rolled 24)
+15. Intimidation check - 1 roll (rolled 8)
+
+That's 15 total rolls.
+
+\boxed{15}",27,singledoc_rolls
+0623c545-f7b5-e2c5-42f9-2c633ac36bb8,Total number of rolls by the player Marisha in this episode?,"I need to go through the transcript and count every time Marisha (playing Keyleth) makes a roll.
+
+Let me search through the episode for Marisha's rolls:
+
+1. Constitution saving throw for poison: ""Marisha: I made the second one. Marisha: A 10. Plus my constitution which is two, three, thirteen.""
+
+2. Investigation check with assistance: ""Marisha: Five.""
+
+3. Persuasion check with disadvantage: ""Marisha: Oh, I have advantage. Marisha: Oh, disadvantage. So eight.""
+
+4. Stealth check: ""Marisha: 12 total.""
+
+5. Perception check: ""Marisha: I'm gonna go ahead and turn into a cave bear. Marisha: And I just go (roaring noise) Marisha: 12 total.""
+
+6. Initiative roll: ""Marisha: 17 as well.""
+
+7. Charisma saving throw: ""Marisha: Make a charisma saving throw? Marisha: That's good. 16.""
+
+8. Attack rolls as bear: ""Marisha: First one probably misses. With my claw, 14. Marisha: With the claw attacks, do I have two claw attacks, do I roll for both? Marisha: Okay, so the first one is 19, Marisha: Second one, second claw attack is 18.""
+
+9. Damage rolls as bear: Multiple damage rolls when attacking
+
+10. Grapple/athletics check: ""Marisha: So I just strength check then? Marisha: Ah, 20.""
+
+11. Lightning bolt damage roll: ""Sam: 8d6. Marisha: 8d6, 8d6. 8?!""
+
+Wait, that was Sam's roll, not Marisha's.
+
+12. Call lightning damage roll: ""Marisha: Got him right in the ass. It just gets straight damage? Marisha: 11 damage.""
+
+13. Healing spell roll: ""Marisha: So you heal, 16, 20 points.""
+
+Looking back at the lightning bolt section:
+""Sam: 8d6. 8d6. 8d6?! ... 13, 14, 15, 16, 17, 18, 19, 20, 21, 22 (mutters softly) 28!""
+This was Sam rolling, not Marisha.
+
+Let me recount Marisha's actual rolls:
+
+1. Constitution save: 1 roll
+2. Investigation assist: 1 roll 
+3. Persuasion with disadvantage: 1 roll
+4. Stealth: 1 roll
+5. Perception: 1 roll  
+6. Initiative: 1 roll
+7. Charisma saving throw: 1 roll
+8. Attack rolls as bear: 2 rolls (19, 18 for claw attacks; 14 for first miss)
+9. Grapple/athletics: 1 roll (natural 20)
+10. Call lightning damage: 1 roll
+11. Healing spell: 1 roll
+
+Wait, let me be more careful about the bear attacks:
+""Marisha: First one probably misses. With my claw, 14. Marisha: With the claw attacks, do I have two claw attacks, do I roll for both? Marisha: Okay, so the first one is 19, Marisha: Second one, second claw attack is 18.""
+
+That's 3 attack rolls total (the first miss at 14, then 19 and 18).
+
+Actually, re-reading: ""First one probably misses. With my claw, 14."" So that's the first attack roll (14), then she asks about two claw attacks, then rolls ""first one is 19"" and ""second claw attack is 18"". So that's 3 attack rolls.
+
+So Marisha's rolls:
+1. Constitution save
+2. Investigation assist roll
+3. Persuasion roll (with disadvantage, so 2 rolls technically, but listed as one action)
+4. Stealth
+5. Perception
+6. Initiative
+7. Charisma saving throw
+8. Bear attack roll #1 (14)
+9. Bear attack roll #2 (19)
+10. Bear attack roll #3 (18)
+11. Athletics/grapple roll (20)
+12. Call lightning damage roll
+13. Healing spell roll
+
+For the persuasion with disadvantage, that counts as 2 rolls (rolling twice and taking the lower).
+The 14 was a miss, then 19 and 18 were hits, so 3 attack rolls.
+
+Wait, let me re-read the persuasion part: ""Marisha: Oh, I have advantage. Marisha: Oh, disadvantage. So eight. Matt: Roll a persuasion roll with disadvantage... Matt: That's your first roll. Now roll again. Marisha: Oh, I have advantage. Matt: No, you have disadvantage. Marisha: Oh, disadvantage. So eight. Matt: Eight.""
+
+So that's 2 rolls for the persuasion with disadvantage.
+
+Total count:
+1. Constitution save
+2. Investigation assist
+3. Persuasion roll #1
+4. Persuasion roll #2
+5. Stealth
+6. Perception
+7. Initiative
+8. Charisma saving throw
+9. Bear attack #1 (miss at 14)
+10. Bear attack #2 (hit at 19)
+11. Bear attack #3 (hit at 18)
+12. Athletics/grapple
+13. Call lightning damage
+14. Healing spell
+
+\boxed{14}",17,singledoc_rolls
+6a796ee2-0fa2-489f-efa6-779375637bd5,Total number of rolls of type Investigation in this episode?,"I need to go through the episode transcript and count all the Investigation rolls mentioned.
+
+Let me search for instances where ""investigation"" or ""investigate"" is mentioned in relation to dice rolls:
+
+1. At one point, Laura asks to ""look for tracks"" and Matt says ""That'd be an investigation roll for you as well.""
+
+2. Later, Laura says ""I'm gonna look for goblin tracks down here and follow those?"" and Matt responds ""You can attempt another investigation check.""
+
+3. When Laura rolls for tracking, Matt mentions ""investigate"" as the skill to use: ""What am I, what is it? That I add it to? Matt: Investigate.""
+
+Looking more carefully through the text, I can see:
+- Laura attempts an investigation check to look for tracks/goblin tracks
+- Matt tells her to make an investigation check
+- She rolls and succeeds with a 17
+
+Wait, let me re-read more carefully:
+
+Actually, I see Laura makes an ""investigation check"" when following tracks of bodies being dragged. The text shows:
+- ""Can I look for goblin tracks down here and follow those?"" 
+- Matt: ""You can attempt another investigation check.""
+- Laura: ""What am I, what is it? That I add it to? Matt: Investigate.""
+- Laura: ""Investigation? Perception? Matt: Investigate. But you advantage on the roll, because you're a ranger, tracking.""
+- Laura: ""Okay. Let's go with a 17.""
+
+So there's one investigation roll made by Laura.
+
+Let me scan again for any other investigation rolls...
+
+I also see Matt mentions ""investigation roll"" when Laura wants to look for tracks initially: ""Laura: I'm gonna look for tracks. Matt: Okay. That'll be an investigation roll for you as well.""
+
+And then later when following the tracks deeper in the mine: ""Matt: You can attempt another investigation check."" referring to looking for goblin tracks.
+
+From what I can see in the transcript:
+1. Laura makes an investigation check for tracking (rolls 17)
+2. This seems to be the only actual investigation roll made in the episode
+
+Looking back through the entire episode, I can only find this one instance where an investigation roll is explicitly mentioned and performed.
+
+$\boxed{1}$",4,singledoc_rolls
+b93766b8-e569-caa5-b02b-67c6275007e8,Total number of rolls of type Intimidation in this episode?,"I need to go through the episode transcript and count all the instances where Intimidation checks are mentioned or performed.
+
+Looking through the transcript:
+
+1. Near the end, Laura attempts an intimidation check when she yells ""surrender"" in Undercommon to the remaining duergar. The text states: ""Make an intimidation check."" and then mentions ""It rolled a one.""
+
+That's the only instance of an Intimidation roll mentioned in this episode.
+
+\boxed{1}",1,singledoc_rolls
+f795fdfd-f174-9a4e-2539-df9364444f41,Number of rolls of natural value 4 in this episode?,"I need to go through the episode transcript and count all the rolls that have a natural value of 4.
+
+Let me scan through the transcript looking for dice rolls:
+
+1. ""Another 12 to hit, 'cause it likes to roll fours, apparently."" - This indicates a roll of 4 that was previously mentioned as part of a 12 total, but the text mentions ""it likes to roll fours"" suggesting there was an actual 4 roll.
+
+2. ""And it does echo. Grog, Grog, Grog, Grog."" - This refers to an echoing sound, not a dice roll.
+
+3. ""That's the ghost pepper cookies."" - This is reference to something else, not a dice roll.
+
+4. Going back through the combat section, I see several rolls like 12, 14, 20, etc., but let me look carefully:
+
+When the umber hulks attack Grog: ""That is a 12 to hit. Pretty sure misses. Travis: Misses. Another 12 to hit, 'cause it likes to roll fours, apparently."" - This means the attack roll was 12 but included a 4 somewhere in the calculation (likely 4 + something = 12 for the attack roll). This is referring to the die result being 4.
+
+Looking more carefully at the text: ""Another 12 to hit, 'cause it likes to roll fours, apparently."" This indicates that one of the attack rolls was 12 and the narrator specifically mentions that it ""likes to roll fours"" - this means one of the die rolls was a natural 4.
+
+Let me re-read more carefully: ""That brings us to the other one who's attacking you, Grog. Matt: That is a 12 to hit. Pretty sure misses. Travis: Misses. Another 12 to hit, 'cause it likes to roll fours, apparently."" - This clearly indicates that the attack roll included a 4 die result, meaning a natural 4 was rolled.
+
+Actually re-reading: ""That brings us to the other one who's attacking you, Grog. That is a 12 to hit. Pretty sure misses. Travis: Misses. Another 12 to hit, 'cause it likes to roll fours, apparently."" - The text ""it likes to roll fours"" suggests that at some point in the session, there were multiple rolls of 4, which is why the monster ""likes to roll fours.""
+
+Wait, let me read the exact line: ""Another 12 to hit, 'cause it likes to roll fours, apparently."" This means on the previous attack roll against Grog, there was a 4 (making the 12 after adding modifiers), and now this second attack also resulted in a 4 being part of the 12.
+
+So there are at least two attacks against Grog where the natural die roll was 4 (resulting in 12s after modifiers).
+
+Looking through the rest of the transcript for other mentions of 4s:
+- ""And it does echo. Grog, Grog, Grog, Grog."" - not a dice roll
+- Various spell damage rolls like 8d6 or other dice formulas
+- Stat checks and other values
+
+The main explicit reference to rolling 4s is: ""Another 12 to hit, 'cause it likes to roll fours, apparently."" - This indicates the die result was a 4 (for the attack that resulted in 12 on the second attack against Grog).
+
+Earlier in that same combat sequence: ""That is a 12 to hit. Pretty sure misses."" - This is the first attack against Grog that also involved a 4 die result.
+
+So there were at least two natural 4s rolled (that made 12s with modifiers) during the umber hulk attacks on Grog.
+
+Looking through more carefully:
+- ""That is a 12 to hit"" - likely a 4 + modifiers = 12
+- ""Another 12 to hit, 'cause it likes to roll fours, apparently"" - definitely indicates a 4 was rolled
+
+\boxed{2}",2,singledoc_rolls
+b8103348-dd1d-5e5f-3939-bd6db6849897,Number of rolls of natural value 13 in this episode?,"I need to go through the episode transcript and count every instance where someone rolls a natural 13 on a d20.
+
+Let me scan through the transcript systematically:
+
+1. Marisha makes a saving throw: ""What'd you roll? ... A 10. Plus my constitution which is two, three, thirteen."" - This is a 13 total, not a natural 13.
+
+2. Orion casts Dispel Magic: ""Orion: 13."" - This is a natural 13.
+
+3. Laura makes a persuasion check: ""Laura: 15, hm?"" - Not a 13.
+
+4. Liam makes a persuasion check: ""Liam: Best roll of the night. I rolled a 20 and a 17. So 19."" - Not a 13.
+
+5. Liam makes another persuasion check: ""Liam: 19."" - Not a 13.
+
+6. Laura makes a persuasion check: ""Laura: Oh, come on, no whammies, no whammies. Okay, well. 15, hm?"" - Not a 13.
+
+7. Liam makes a stealth check: ""Liam: 29."" - Not a 13.
+
+8. Laura makes a stealth check: ""Laura: 17."" - Not a 13.
+
+9. Laura makes another stealth check: ""Laura: I rolled 17."" - Not a 13.
+
+10. Liam makes a perception check: ""Liam: 18."" - Not a 13.
+
+11. Liam makes an investigation check: ""Liam: 15, 15."" - Not a 13.
+
+12. Laura makes an investigation check: ""Laura: What am I, what is it? That I add it to? ... Oh sweet. Okay. Let's go with a 17."" - Not a 13.
+
+13. Liam makes a stealth check: ""Liam: 18, 18."" - Not a 13.
+
+14. Liam makes an athletics check: ""Liam: 18."" - Not a 13.
+
+15. Liam makes another athletics check: ""Liam: Okay. ... Great great great. Dexterity you say? 18."" - Not a 13.
+
+16. Liam makes another check: ""Liam: Oh sorry, yeah, that's 21. 22, 22."" - Not a 13.
+
+17. Liam makes an acrobatics check: ""Liam: 16 (mumbles) 29."" - Not a 13.
+
+18. Liam makes another attack: ""Liam: 15."" - Not a 13.
+
+19. Various attack rolls and damage rolls throughout - scanning for 13...
+
+20. Sam casts lightning bolt and rolls damage: ""Sam: 8d6. ... 8? ... Shit! (group laughs) Uh, six, seven, eight, nine, 10, 11, 12. (group laughs) 13, 14, 15, 16, 17, 18, 19, 20, 21, 22 (mutters softly) 28!"" - This includes a 13 in the sequence, but that's a damage roll, not a d20 roll.
+
+21. Checking through initiative rolls: ""Laura: 24."" - Not a 13.
+
+22. Taliesin makes an attack: ""Taliesin: Aha! That will be a-- with the plus one, that's a 28, 29, 30 to hit."" - Not a 13.
+
+23. Taliesin makes another attack: ""Taliesin: That's still 25 to hit."" - Not a 13.
+
+24. Marisha makes an athletics check: ""Marisha: Ah, 20!"" - Not a 13.
+
+25. Various attack rolls throughout the combat...
+
+26. Orion makes an attack: ""Orion: Sweet, that does not hit. ... What'd you roll? ... Uh, 11."" - Not a 13.
+
+27. Laura makes attacks: ""Laura: Oh, okay. ... 18. No, lying. 20."" - Not a 13.
+
+28. Taliesin makes attacks: ""Taliesin: 24 to hit."" - Not a 13.
+
+29. Various other rolls...
+
+30. Liam makes an attack: ""Liam: Okay, this is 27."" - Not a 13.
+
+31. Liam makes another attack: ""Liam: Right in his guts, that's shit. So, fuck that. And this one is way better. So that's 27."" - Not a 13.
+
+32. Laura makes attacks: ""Laura: 27. ... 19."" - Not a 13.
+
+33. Laura makes another attack: ""Laura: 19."" - Not a 13.
+
+34. Liam makes a stealth check: ""Liam: I rolled a 29 of stealth"" - Not a 13.
+
+35. Laura makes a stealth check: ""Laura: Oh, a 20. Aw! 17, okay."" - Not a 13.
+
+36. Various other rolls throughout the combat...
+
+37. Orion makes an attack: ""Orion: 14."" - Not a 13.
+
+38. Laura makes attacks: ""Laura: 27."" - Not a 13.
+
+39. Laura makes another attack: ""Laura: 23."" - Not a 13.
+
+40. Sam makes a constitution check: ""Sam: A d8. You gotta roll it. ... Liam: 15. (group laughs) ... Liam: It came up a one. ... Travis: 22!"" - Not a 13.
+
+41. Orion makes an attack: ""Orion: 14."" - Not a 13.
+
+42. Laura makes an attack: ""Laura: 23."" - Not a 13.
+
+43. Laura makes an intimidation check: ""Laura: eight."" - Not a 13.
+
+Looking back at the beginning, I found one instance where Orion rolled a 13 for his Dispel Magic check: ""Orion: 13. ... Matt: 13? ... Orion: Yeah.""
+
+After scanning the entire transcript, I found only one natural roll of 13.
+
+$\boxed{1}$",3,singledoc_rolls
+d196bfaa-4da0-1490-c974-dec47288f7ca,"In this episode, what percentage of rolls were of value 4? round to the nearest integer.",[ANSWER_ERROR in plan] APITimeoutError: Request timed out.,2,singledoc_rolls

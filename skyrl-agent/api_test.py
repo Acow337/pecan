@@ -1,0 +1,24 @@
+import json
+from openai import OpenAI
+
+
+client = OpenAI(
+    api_key="9780fdfc46913f648ec4254e41965a2f",
+    base_url="https://idealab.alibaba-inc.com/api/openai/v1"
+)
+
+completion = client.chat.completions.create(
+    model="qwen3-coder-plus",
+    messages=[
+    {
+      "role": "system",
+      "content": "You are an intelligent memory assistant.\n\nYour task is to:\n1. Use the 'next_chunk' tool first to get the first chunk, then read each chunk carefully\n2. Identify information relevant to possible problems\n3. Update your memory to combine previous findings with new information from the current section\n4. Keep all relevant details while maintaining a concise, organized memory\n5. Once you have enough information, move to next chunk\n\nYou need to analyze and remember the right memory about the following text chunks by your tools.\n\nSearch, write or move to next chunk freely.\n\nIMPORTANT: Your work directory is './workspace/name_3_4', the file operation MUST be under the work directory\n\nIMPORTANT: You need to use the ‘next_chunk’ tool to get the first chunk.\n\n---\n\nYou have access to the following functions:\n\n---- BEGIN FUNCTION #1: finish ----\nDescription: Use this tool when:\n- You want to search some related memory item in a specific file\n\nParameters:\n  (1) file_path (string, required): Path to the file to search in (e.g., '/tmp/guest/example.txt')\n  (2) pattern (string, required): Text pattern to search for\n---- END FUNCTION #1 ----\n\n---- BEGIN FUNCTION #2: glob ----\nDescription: Use this tool when:\n- when you want to look up the memory file list of your memory directory\nParameters:\n  (1) pattern (string, required): Glob pattern to match files (e.g., '*.txt', 'data/**/*.csv')\n  (2) directory (string, required): Base directory to search in (default: '/tmp/guest')\n---- END FUNCTION #2 ----\n\n---- BEGIN FUNCTION #3: file_editor ----\nDescription: A powerful filesystem editing tool that enables viewing, creating, editing,\n    and undoing changes to files and directories. Supports text and image files,\n    with automatic encoding detection, size limits, and history management.\n\n    Use this tool when:\n    - You need to read, write, or modify files in the workspace\n    - You want to view directory contents or image files (as base64)\n    - You need to perform precise text replacements or insertions\n    - You want to undo the last edit operation on a file\n\n    Supported commands:\n    - view: Display file content or list directory\n    - create: Create a new file with given content\n    - str_replace: Replace all occurrences of `old_str` with `new_str` (requires uniqueness)\n    - insert: Insert `new_str` at a specific line number\n\n    - undo_edit: Revert the last edit on a file\n\n    Note: All paths must be absolute. Maximum file size is 10MB by default.\nParameters:\n  (1) command (string, required): The operation to perform on the file system.\nAllowed values: [\"view\", \"create\", \"str_replace\", \"insert\", \"undo_edit\"]\n  (2) path (string, required): Absolute path to the target file or directory.\n  (3) file_text (string, optional): Required for 'create' and 'insert'/'str_replace' in some contexts. The text content to write or insert.\n  (4) view_range (array, optional): Optional for 'view'. [start_line, end_line] to display a specific range of the file.\n  (5) old_str (string, optional): Required for 'str_replace'. The exact string to be replaced.\n  (6) new_str (string, optional): Required for 'str_replace' and 'insert'. The new string to insert or replace with.\n  (7) insert_line (integer, optional): Required for 'insert'. Line number (1-based) where new content should be inserted. Use 0 to insert at beginning.\n---- END FUNCTION #3 ----\n\n---- BEGIN FUNCTION #4: next_chunk ----\nDescription: move to the next chunk when you confirm that you have completed with the current context or no chunks are provided\nParameters:\n---- END FUNCTION #4 ----\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\n\n<function=example_function_name>\n<parameter=example_parameter_1>value_1</parameter>\n<parameter=example_parameter_2>\nThis is the value for the second parameter\nthat can span\nmultiple lines\n</parameter>\n</function>\n\n<IMPORTANT>\nReminder:\n- Function calls MUST follow the specified format, start with <function= and end with </function>\n- Required parameters MUST be specified\n- Only call one function at a time\n- You may provide optional reasoning for your function call in natural language BEFORE the function call, but NOT after.\n- If there is no function call available, answer the question like normal with your current knowledge and do not tell the user about function calls\n</IMPORTANT>"
+    },
+    {
+      "role": "user",
+      "content": "please do the memory task"
+    }
+  ]
+)
+
+print(completion.choices[0].message)

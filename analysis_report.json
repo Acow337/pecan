@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "total_results": 272,
+    "numeric_results": 69,
+    "llm_judge_results": 203,
+    "overall_accuracy": 0.53513305874746,
+    "numeric_accuracy": 0.31820568085955236,
+    "llm_judge_accuracy": 0.6088669950738916,
+    "total_score": 145.55619197930912,
+    "numeric_score": 21.956191979309114,
+    "llm_score": 123.60000000000001
+  },
+  "analysis": {
+    "total_questions": 272,
+    "numeric_questions": 69,
+    "non_numeric_questions": 203,
+    "overall_performance": {
+      "accuracy": "53.51%",
+      "numeric_accuracy": "31.82%",
+      "llm_accuracy": "60.89%"
+    }
+  },
+  "recommendations": [
+    "数值类型答案的准确率较低，建议优化数值提取算法",
+    "LLM判断类型的准确率有提升空间，可以考虑更精确的匹配规则",
+    "部分答案为None，需要检查响应生成逻辑",
+    "建议增加更多的训练数据来提高模型性能"
+  ]
+}

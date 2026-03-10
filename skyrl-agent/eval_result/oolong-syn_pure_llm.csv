@@ -1,0 +1,263 @@
+﻿id,question,response,golden_answer,question_type
+10000000,"In the above data, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: abbreviation, entity, human being, numeric value, location, description and abstract concept.","I need to analyze each question and determine what category its answer would fall into:
+
+1. ""What is one of the languages of the Sioux?"" - Answer would be a language name (entity)
+2. ""What is the name of the Family Circus's dog?"" - Answer would be a name (entity) 
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - Answer would be a verdict like ""guilty"" (description/abstract concept)
+4. ""What does snafu stand for?"" - Answer would be an expansion of the acronym (abbreviation)
+5. ""How many colors are there in a rainbow?"" - Answer would be a number (numeric value)
+6. ""Where did the saying 'rule of thumb' come from?"" - Answer would be an origin story (description/abstract concept)
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - Answer would be a person's name (human being)
+8. ""When reading classified ads, what does EENTY: other stand for?"" - Answer would be an expansion of the acronym (abbreviation)
+9. ""What is RAM in the computer?"" - Answer would be an expansion of the acronym (abbreviation)
+10. ""What does NAFTA stand for?"" - Answer would be an expansion of the acronym (abbreviation)
+11. ""What film marked Robert Redford's directorial debut?"" - Answer would be a movie title (entity)
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - Answer would be a person's name (human being)
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - Answer would be a description/explanation (description/abstract concept)
+14. ""What is the regular price?"" - Answer would be a price/amount (numeric value)
+
+Now counting:
+- Abbreviation: 4 (snafu, EENTY, RAM, NAFTA)
+- Entity: 3 (language name, dog name, film title)
+- Human being: 2 (author, Rockefeller)
+- Numeric value: 2 (rainbow colors, price)
+- Description and abstract concept: 3 (verdict, origin story, explanation)
+- Location: 0
+
+Label: abbreviation",['abbreviation'],ANSWER_TYPE.LABEL
+10000001,"In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: abbreviation, entity, human being, numeric value, location, description and abstract concept.","I need to analyze each question and determine what category its answer would fall into:
+
+1. ""What is one of the languages of the Sioux?"" - This would be an 'entity' (a specific language name)
+2. ""What is the name of the Family Circus's dog?"" - This would be an 'entity' (a character name)
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - This would be a 'description and abstract concept' (the verdict is a legal outcome/concept)
+4. ""What does snafu stand for?"" - This is an 'abbreviation' (acronym definition)
+5. ""How many colors are there in a rainbow?"" - This is a 'numeric value'
+6. ""Where did the saying 'rule of thumb' come from?"" - This would be 'description and abstract concept' (explaining the origin of a saying)
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - This is a 'human being'
+8. ""When reading classified ads, what does EENTY: other stand for?"" - This is an 'abbreviation'
+9. ""What is RAM in the computer?"" - This is an 'abbreviation'
+10. ""What does NAFTA stand for?"" - This is an 'abbreviation'
+11. ""What film marked Robert Redford's directorial debut?"" - This is an 'entity' (movie title)
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - This is a 'human being'
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - This is 'description and abstract concept' (describing how/why something happens)
+14. ""What is the regular price?"" - This would be a 'numeric value' (price)
+
+Now I'll count each label:
+- abbreviation: 4 (snafu, EENTY, RAM, NAFTA)
+- entity: 3 (language, dog's name, film title)
+- human being: 2 (author, Rockefeller)
+- numeric value: 2 (rainbow colors, price)
+- description and abstract concept: 3 (verdict, origin of saying, how Mr. Shimerda is out of place)
+- location: 0
+
+The least common label is 'location' with 0 occurrences.
+
+Label: location",['location'],ANSWER_TYPE.LABEL
+10000002,"In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: abbreviation is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to analyze each question to determine its category, then compare the frequencies of 'abbreviation' and 'entity' labels.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux?"" - This asks for a language name, which would be an 'entity'
+2. ""What is the name of the Family Circus's dog?"" - This asks for a name/dog's name, which would be an 'entity'
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - This asks for a legal verdict, which would be a 'description and abstract concept'
+4. ""What does snafu stand for?"" - This asks for what an acronym stands for, so 'abbreviation'
+5. ""How many colors are there in a rainbow?"" - This asks for a number, so 'numeric value'
+6. ""Where did the saying 'rule of thumb' come from?"" - This asks for an origin/location, so 'location'
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - This asks for a person, so 'human being'
+8. ""When reading classified ads, what does EENTY: other stand for?"" - This asks for what an acronym stands for, so 'abbreviation'
+9. ""What is RAM in the computer?"" - This asks for what an acronym stands for, so 'abbreviation'
+10. ""What does NAFTA stand for?"" - This asks for what an acronym stands for, so 'abbreviation'
+11. ""What film marked Robert Redford's directorial debut?"" - This asks for a movie title, which would be an 'entity'
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - This asks for a specific person, so 'human being'
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - This asks for a description/explanation, so 'description and abstract concept'
+14. ""What is the regular price?"" - This asks for a price (number), so 'numeric value'
+
+Now counting:
+- 'abbreviation': 4 (questions 4, 8, 9, 10)
+- 'entity': 3 (questions 1, 2, 11)
+
+Therefore, 'abbreviation' appears 4 times while 'entity' appears 3 times.
+
+Answer: abbreviation is more common than entity",['more common than'],ANSWER_TYPE.COMPARISON
+10000003,"In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: abbreviation is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to categorize each question based on what type of answer it would require, then count the frequency of 'abbreviation' and 'human being' labels.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux?"" - entity (language)
+2. ""What is the name of the Family Circus's dog?"" - entity (name of dog)
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - description and abstract concept (verdict/opinion)
+4. ""What does snafu stand for?"" - abbreviation (acronym definition)
+5. ""How many colors are there in a rainbow?"" - numeric value (number)
+6. ""Where did the saying 'rule of thumb' come from?"" - location (origin)
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - human being (author)
+8. ""When reading classified ads, what does EENTY: other stand for?"" - abbreviation (acronym definition)
+9. ""What is RAM in the computer?"" - abbreviation (acronym definition)
+10. ""What does NAFTA stand for?"" - abbreviation (acronym definition)
+11. ""What film marked Robert Redford's directorial debut?"" - entity (film title)
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - human being (person)
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - description and abstract concept (explanation)
+14. ""What is the regular price?"" - numeric value (price)
+
+Counting abbreviations: Questions 4, 8, 9, 10 = 4 total
+Counting human beings: Questions 7, 12 = 2 total
+
+Answer: abbreviation is more common than human being",['more common than'],ANSWER_TYPE.COMPARISON
+10000004,"In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: abbreviation is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to analyze each question to determine what category its answer would fall into, then count the frequencies of 'abbreviation' and 'numeric value' labels.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux?"" - This would be an 'entity' (specific language name)
+2. ""What is the name of the Family Circus's dog?"" - This would be an 'entity' (name of dog)
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - This would be a 'description and abstract concept' (verdict like ""guilty"" or ""not guilty"")
+4. ""What does snafu stand for?"" - This is asking for expansion of acronym → 'abbreviation'
+5. ""How many colors are there in a rainbow?"" - This asks for a number → 'numeric value'
+6. ""Where did the saying 'rule of thumb' come from?"" - This asks for origin/historical explanation → 'description and abstract concept'
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - This asks for a person → 'human being'
+8. ""When reading classified ads, what does EENTY: other stand for?"" - This asks for acronym expansion → 'abbreviation'
+9. ""What is RAM in the computer?"" - This asks for definition of acronym → 'abbreviation'
+10. ""What does NAFTA stand for?"" - This asks for acronym expansion → 'abbreviation'
+11. ""What film marked Robert Redford's directorial debut?"" - This asks for movie title → 'entity'
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - This asks for a specific person → 'human being'
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - This asks for explanation/description → 'description and abstract concept'
+14. ""What is the regular price?"" - This asks for a monetary amount → 'numeric value'
+
+Now counting:
+- 'abbreviation': Questions 4, 8, 9, 10 = 4 total
+- 'numeric value': Questions 5, 14 = 2 total
+
+Answer: abbreviation is more common than numeric value",['more common than'],ANSWER_TYPE.COMPARISON
+10000005,"In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: abbreviation is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to analyze each question to determine what category its answer would fall into, then count the frequencies of 'abbreviation' and 'location' categories.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux?"" - This would be an 'entity' (specific language name)
+2. ""What is the name of the Family Circus's dog?"" - This would be an 'entity' (name of dog)
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - This would be a 'description and abstract concept' (verdict like ""guilty"" or ""not guilty"")
+4. ""What does snafu stand for?"" - This is clearly an 'abbreviation' (acronym definition)
+5. ""How many colors are there in a rainbow?"" - This would be a 'numeric value'
+6. ""Where did the saying 'rule of thumb' come from?"" - This would be a 'location' or 'description and abstract concept' (explaining origin)
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - This would be a 'human being'
+8. ""When reading classified ads, what does EENTY: other stand for?"" - This is an 'abbreviation' (acronym definition)
+9. ""What is RAM in the computer?"" - This is an 'abbreviation' (acronym definition)
+10. ""What does NAFTA stand for?"" - This is an 'abbreviation' (acronym definition)
+11. ""What film marked Robert Redford's directorial debut?"" - This would be an 'entity' (movie title)
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - This would be a 'human being'
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - This would be a 'description and abstract concept' (explanation)
+14. ""What is the regular price?"" - This would be a 'numeric value'
+
+Now counting:
+- Abbreviation: Questions 4, 8, 9, 10 = 4 total
+- Location: Question 6 = 1 total
+
+Answer: abbreviation is more common than location",['more common than'],ANSWER_TYPE.COMPARISON
+10000006,"In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: abbreviation is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to analyze each question to determine its category, then count the frequencies of 'abbreviation' and 'description and abstract concept' labels.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux ?"" - This asks for a language name, which would be an 'entity'
+
+2. ""What is the name of the Family Circus 's dog ?"" - This asks for a name, which would be an 'entity'
+
+3. ""What was the verdict in the 1925 trial of John T. Scopes ?"" - This asks for a verdict (like ""guilty"", ""not guilty""), which is a 'description and abstract concept'
+
+4. ""What does snafu stand for ?"" - This asks for what an acronym stands for, which is an 'abbreviation'
+
+5. ""How many colors are there in a rainbow ?"" - This asks for a number, which is a 'numeric value'
+
+6. ""Where did the saying `` rule of thumb '' come from ?"" - This asks for an origin/location, which is a 'location'
+
+7. ""Who was the author of the famous fairy tale `` Snow White and Seven Dwarfs '' ?"" - This asks for a person, which is a 'human being'
+
+8. ""When reading classified ads , what does EENTY : other stand for ?"" - This asks for what an acronym stands for, which is an 'abbreviation'
+
+9. ""What is RAM in the computer ?"" - This asks for what an acronym stands for, which is an 'abbreviation'
+
+10. ""What does NAFTA stand for ?"" - This asks for what an acronym stands for, which is an 'abbreviation'
+
+11. ""What film marked Robert Redford 's directorial debut ?"" - This asks for a movie title, which is an 'entity'
+
+12. ""Which Rockefeller was sometimes called `` JDR3 '' ?"" - This asks for a person, which is a 'human being'
+
+13. ""In My Antonia , how is Mr. Shimerda out of place on the farm ?"" - This asks for an explanation of how something is, which is a 'description and abstract concept'
+
+14. ""What is the regular price ?"" - This asks for a price (a number), which is a 'numeric value'
+
+Now counting:
+- 'abbreviation': Questions 4, 8, 9, 10 = 4 occurrences
+- 'description and abstract concept': Questions 3, 13 = 2 occurrences
+
+Answer: abbreviation is more common than description and abstract concept",['more common than'],ANSWER_TYPE.COMPARISON
+10000007,"In the above data, is label 'entity' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: entity is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to analyze each question to determine what category its answer would fall into, then count the frequencies of 'entity' and 'human being' labels.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux?"" - Answer would be a language (e.g., ""Lakota"") → entity
+2. ""What is the name of the Family Circus's dog?"" - Answer would be a name (e.g., ""Dolly"") → entity  
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - Answer would be ""guilty"" or similar → description/abstract concept
+4. ""What does snafu stand for?"" - Answer would be an abbreviation → abbreviation
+5. ""How many colors are there in a rainbow?"" - Answer would be a number → numeric value
+6. ""Where did the saying 'rule of thumb' come from?"" - Answer would be a location/explanation → location or description/abstract concept
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - Answer would be a person → human being
+8. ""When reading classified ads, what does EENTY: other stand for?"" - Answer would be an abbreviation → abbreviation
+9. ""What is RAM in the computer?"" - Answer would be an abbreviation → abbreviation
+10. ""What does NAFTA stand for?"" - Answer would be an abbreviation → abbreviation
+11. ""What film marked Robert Redford's directorial debut?"" - Answer would be a movie title → entity
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - Answer would be a person's name → human being
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - Answer would be a description → description/abstract concept
+14. ""What is the regular price?"" - Answer would be a numeric value → numeric value
+
+Now counting:
+- Entity: Questions 1, 2, 11 → 3 total
+- Human being: Questions 7, 12 → 2 total
+
+Answer: entity is more common than human being",['more common than'],ANSWER_TYPE.COMPARISON
+10000008,"In the above data, is label 'entity' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: entity is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to analyze each question to determine what category its answer would fall into, then count the frequencies of 'entity' and 'numeric value' labels.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux?"" - This asks for a language name, which is an 'entity'
+2. ""What is the name of the Family Circus's dog?"" - This asks for a name/dog breed, which is an 'entity'
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - This asks for a legal verdict (like ""guilty""/""not guilty""), which is an 'entity'
+4. ""What does snafu stand for?"" - This asks for the meaning of an abbreviation, which is 'abbreviation'
+5. ""How many colors are there in a rainbow?"" - This asks for a number, which is 'numeric value'
+6. ""Where did the saying 'rule of thumb' come from?"" - This asks for an origin/story, which is 'description and abstract concept'
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - This asks for a person, which is 'human being'
+8. ""When reading classified ads, what does EENTY: other stand for?"" - This asks for the meaning of an abbreviation, which is 'abbreviation'
+9. ""What is RAM in the computer?"" - This asks for the meaning of an acronym, which is 'abbreviation'
+10. ""What does NAFTA stand for?"" - This asks for the meaning of an abbreviation, which is 'abbreviation'
+11. ""What film marked Robert Redford's directorial debut?"" - This asks for a movie title, which is an 'entity'
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - This asks for a specific person, which is 'human being'
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - This asks for an explanation/description, which is 'description and abstract concept'
+14. ""What is the regular price?"" - This asks for a price (number), which is 'numeric value'
+
+Now counting:
+- 'entity': Questions 1, 2, 3, 11 = 4 occurrences
+- 'numeric value': Questions 5, 14 = 2 occurrences
+
+Answer: entity is more common than numeric value",['more common than'],ANSWER_TYPE.COMPARISON
+10000009,"In the above data, is label 'entity' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: entity is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.","I need to analyze each question to determine what category its answer would fall into, then count the frequency of 'entity' and 'location' labels.
+
+Let me go through each question:
+
+1. ""What is one of the languages of the Sioux?"" - This asks for a language name, which is an 'entity'
+2. ""What is the name of the Family Circus's dog?"" - This asks for a dog's name, which is an 'entity'
+3. ""What was the verdict in the 1925 trial of John T. Scopes?"" - This asks for a verdict, which is a 'description and abstract concept'
+4. ""What does snafu stand for?"" - This asks for an abbreviation expansion, which is 'abbreviation'
+5. ""How many colors are there in a rainbow?"" - This asks for a number, which is 'numeric value'
+6. ""Where did the saying 'rule of thumb' come from?"" - This asks for a location/origin, which is 'location'
+7. ""Who was the author of the famous fairy tale 'Snow White and Seven Dwarfs'?"" - This asks for a person, which is 'human being'
+8. ""When reading classified ads, what does EENTY: other stand for?"" - This asks for an abbreviation expansion, which is 'abbreviation'
+9. ""What is RAM in the computer?"" - This asks for an abbreviation expansion, which is 'abbreviation'
+10. ""What does NAFTA stand for?"" - This asks for an abbreviation expansion, which is 'abbreviation'
+11. ""What film marked Robert Redford's directorial debut?"" - This asks for a movie title, which is an 'entity'
+12. ""Which Rockefeller was sometimes called 'JDR3'?"" - This asks for a specific person, which is 'human being'
+13. ""In My Antonia, how is Mr. Shimerda out of place on the farm?"" - This asks for an explanation/description, which is 'description and abstract concept'
+14. ""What is the regular price?"" - This asks for a monetary amount, which is 'numeric value'
+
+Now counting:
+- Entity: questions 1, 2, 11 = 3 occurrences
+- Location: question 6 = 1 occurrence
+
+Entity appears 3 times, location appears 1 time.
+
+Answer: entity is more common than location",['more common than'],ANSWER_TYPE.COMPARISON

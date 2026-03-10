@@ -1,0 +1,2463 @@
+{
+  "statistics": {
+    "total_results": 272,
+    "numeric_results": 69,
+    "llm_judge_results": 203,
+    "overall_accuracy": 0.53513305874746,
+    "numeric_accuracy": 0.31820568085955236,
+    "llm_judge_accuracy": 0.6088669950738916,
+    "total_score": 145.55619197930912,
+    "numeric_score": 21.956191979309114,
+    "llm_score": 123.60000000000001
+  },
+  "detailed_results": [
+    {
+      "id": 13000009,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, description and abstract concept, human being, location, entity, abbreviation.",
+      "response": "Label: location",
+      "golden_answer": "['human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000010,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: numeric value is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000009,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, description and abstract concept, human being, location, entity, abbreviation.",
+      "response": null,
+      "golden_answer": "['human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "no_response"
+    },
+    {
+      "id": 13000010,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: numeric value is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000011,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: numeric value is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000012,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: numeric value is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000013,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: numeric value is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000014,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000015,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: description and abstract concept is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000016,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: description and abstract concept is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000017,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is same frequency as abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000018,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: human being is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000019,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: human being is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000020,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: human being is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is more common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000021,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: location is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is same frequency as entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000022,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000023,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 26",
+      "golden_answer": "[28]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.8618331128380237,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000024,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 42",
+      "golden_answer": "[23]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.13349849033520889,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000025,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 2",
+      "golden_answer": "[20]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.07597891352769315,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000026,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 22",
+      "golden_answer": "[35]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.524219672451949,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000027,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 3",
+      "golden_answer": "[40]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.05679455427128721,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000028,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 1537",
+      "golden_answer": "[42]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000029,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 94706",
+      "golden_answer": "[94706]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000030,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 56214. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: human being.",
+      "response": "Label: human being",
+      "golden_answer": "['human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000031,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 56214. Among instances associated with these users, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: human being.",
+      "response": "Label: human being",
+      "golden_answer": "['human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000032,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 56214. Among instances associated with these users, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 1",
+      "golden_answer": "[1]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 1.0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000033,
+      "question": "In the above data, which user has the most instances with the label human being? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 90816",
+      "golden_answer": "[90816]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000034,
+      "question": "In the above data, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, human being, location, description and abstract concept, entity, abbreviation.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000035,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, human being, location, description and abstract concept, entity, abbreviation.",
+      "response": "Label: human being",
+      "golden_answer": "['human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000036,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: numeric value is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000037,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: numeric value is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than location",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000038,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: numeric value is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "I cannot determine the answer because the actual category labels for each question are not provided in the context.txt file. The file contains 188 questions in the format \"Date: XXX || User: XXX || Instance: [question]\", and it states that each question has an answer that can be described as one of 6 categories: 'numeric value', 'human being', 'location', 'description and abstract concept', 'entity', 'abbreviation'. However, the specific category label for each individual question is not included in the visible text of the file, so I cannot count the occurrences of 'numeric value' versus 'description and abstract concept' categories to make the comparison requested.",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000039,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: numeric value is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is same frequency as entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000040,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000041,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: human being is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000042,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: human being is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000043,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: human being is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000044,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: location is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000045,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: location is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is same frequency as entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000046,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000047,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: description and abstract concept is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000048,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000049,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: entity is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000050,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 54",
+      "golden_answer": "[58]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.8654220221634222,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000051,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 2",
+      "golden_answer": "[1]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000052,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 24",
+      "golden_answer": "[35]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.580247317156697,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000053,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 2",
+      "golden_answer": "[4]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.4053964424986395,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000054,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": null,
+      "golden_answer": "[13]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.0,
+      "method": "no_response"
+    },
+    {
+      "id": 13000055,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 65",
+      "golden_answer": "[77]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.7519621885833895,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 13000056,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 75925",
+      "golden_answer": "[75925]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000057,
+      "question": "In the above data, which user is represented the second most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 69046",
+      "golden_answer": "[69046]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 13000058,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 32716. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: abbreviation, numeric value, location.",
+      "response": "Label: numeric value",
+      "golden_answer": "['numeric value']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000012,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: abbreviation, entity, location, description and abstract concept, human being, numeric value.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000013,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: entity is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is same frequency as human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000014,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: description and abstract concept is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000015,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: human being is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000016,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 84",
+      "golden_answer": "[64]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.5820373093897362,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000017,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 93",
+      "golden_answer": "[66]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.48847734691584854,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000018,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 164",
+      "golden_answer": "[63]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000019,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 7",
+      "golden_answer": "[69]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.07709510580542644,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000020,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 35",
+      "golden_answer": "[58]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.500282128075298,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000021,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 96",
+      "golden_answer": "[68]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.4859719259533275,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000022,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 64959",
+      "golden_answer": "[64959]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000023,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: human being, location, abbreviation, entity, description and abstract concept.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000024,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: human being, location, abbreviation, entity, description and abstract concept.",
+      "response": "Label: location",
+      "golden_answer": "['location', 'description and abstract concept']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.7,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000025,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'human being' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: human being is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as location",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000026,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'human being' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: human being is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000027,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'human being' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: human being is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as entity",
+      "golden_answer": "['same frequency as']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000028,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'human being' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: human being is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000029,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000030,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'location' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: location is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000031,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'location' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: location is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than description and abstract concept",
+      "golden_answer": "['same frequency as']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000032,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'abbreviation' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: abbreviation is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000033,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'abbreviation' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: abbreviation is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000034,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, is label 'entity' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: entity is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000035,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 3",
+      "golden_answer": "[3]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 1.0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000036,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 64959. Among instances associated with these users, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 3",
+      "golden_answer": "[2]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.4053964424986395,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000037,
+      "question": "In the above data, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: human being, description and abstract concept, abbreviation, location, numeric value, entity.",
+      "response": "Label: entity",
+      "golden_answer": "['entity']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000038,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: human being, description and abstract concept, abbreviation, location, numeric value, entity.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000039,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: human being is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as description and abstract concept",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000040,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: human being is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is more common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000041,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: human being is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is more common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000042,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: human being is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000043,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: human being is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000044,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is same frequency as abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000045,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: description and abstract concept is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000046,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: description and abstract concept is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is same frequency as entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000047,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: abbreviation is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is less common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000048,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: abbreviation is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is less common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000049,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: abbreviation is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is less common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000050,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: location is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000051,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: location is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is same frequency as entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000052,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: numeric value is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is same frequency as entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000053,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 3385",
+      "golden_answer": "[63]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000054,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 178",
+      "golden_answer": "[78]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000055,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 24",
+      "golden_answer": "[28]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.7676319197574593,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000056,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 27",
+      "golden_answer": "[75]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.2844582472000673,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000057,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 50",
+      "golden_answer": "[55]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.8344399739238298,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000058,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 233",
+      "golden_answer": "[89]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 14000059,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 63470",
+      "golden_answer": "[63470]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000060,
+      "question": "In the above data, which user is represented the second most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 66212",
+      "golden_answer": "[66212]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 14000061,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 15995. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: entity.",
+      "response": "Label: entity",
+      "golden_answer": "['entity']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000200,
+      "question": "In the above data, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: location, numeric value, description and abstract concept, abbreviation, human being, entity.",
+      "response": "Label: entity",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000201,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: location, numeric value, description and abstract concept, abbreviation, human being, entity.",
+      "response": "Label: location",
+      "golden_answer": "['entity']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000202,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: location is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000203,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000204,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: location is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000205,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: numeric value is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Based on my analysis of the chunks, I can determine the comparison between 'numeric value' and 'description and abstract concept' labels.\n\nFrom examining the individual chunk analyses:\n\nChunk aa: Numeric Value: 16, Description and Abstract Concept: 14\nChunk ab: Numeric value: 11, Description and abstract concept: 13\nChunk ac: Numeric value: 9, Description and abstract concept: 9\nChunk ad: Numeric value: 13, Description and abstract concept: 6\nChunk ae: Numeric Value: 10, Description and Abstract Concept: 9\nChunk af: Numeric value: 5, Description and abstract concept: 16\nChunk ag: numeric value: 8, description and abstract concept: 14\nChunk ah: 6 numeric value questions and 8 description and abstract concept questions\n\nAdding up the totals:\nNumeric Value: 16+11+9+13+10+5+8+6 = 78\nDescription and Abstract Concept: 14+13+9+6+9+16+14+8 = 89\n\nTherefore, Answer: numeric value is less common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000206,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000207,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: numeric value is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000208,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: numeric value is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000209,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000210,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: description and abstract concept is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000211,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: abbreviation is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is less common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000212,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: abbreviation is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000213,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: human being is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000214,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 270",
+      "golden_answer": "[127]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000215,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 57",
+      "golden_answer": "[154]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.2929693189612148,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000216,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 101",
+      "golden_answer": "[135]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.644484237003746,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000217,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 129",
+      "golden_answer": "[175]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.632895390882428,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000218,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 91",
+      "golden_answer": "[123]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.6357214072644706,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000219,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 4",
+      "golden_answer": "[73]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.04138400098274331,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000220,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 16359. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, human being, entity, description and abstract concept, abbreviation.",
+      "response": "Label: entity",
+      "golden_answer": "['numeric value']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000221,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 16359. Among instances associated with these users, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, human being, entity, description and abstract concept, abbreviation.",
+      "response": "Label: entity",
+      "golden_answer": "['description and abstract concept', 'abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000222,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 16359. Among instances associated with these users, is label 'numeric value' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: numeric value is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000223,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 16359. Among instances associated with these users, is label 'numeric value' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: numeric value is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000224,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 16359. Among instances associated with these users, is label 'numeric value' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: numeric value is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000225,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: location, human being, entity, abbreviation, numeric value, description and abstract concept.",
+      "response": "Label: description and abstract concept",
+      "golden_answer": "['location']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000226,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: location is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000227,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: location is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000228,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000229,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: location is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000230,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: location is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than description and abstract concept",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000231,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: human being is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000232,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: human being is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000233,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: human being is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000234,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: entity is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Cannot determine the answer because the actual labels (entity, abbreviation, etc.) are not present in the provided context file. The file contains 787 questions but no category labels for each question, making it impossible to count the frequency of 'entity' vs 'abbreviation' labels.",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000235,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: entity is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000236,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: entity is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000237,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: abbreviation is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000238,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 60",
+      "golden_answer": "[100]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.49702662812682585,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000239,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 143",
+      "golden_answer": "[155]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.8532300450568281,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000240,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 0",
+      "golden_answer": "[161]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000241,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 1209",
+      "golden_answer": "[134]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000242,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 5178",
+      "golden_answer": "[116]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000243,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 118",
+      "golden_answer": "[121]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.9375184329348241,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 15000244,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 30970",
+      "golden_answer": "[30970]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000245,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 62297. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, description and abstract concept, abbreviation, human being, entity.",
+      "response": "Label: human being",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000246,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 62297. Among instances associated with these users, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: numeric value, description and abstract concept, abbreviation, human being, entity.",
+      "response": "Label: numeric value",
+      "golden_answer": "['description and abstract concept', 'entity']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000247,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 62297. Among instances associated with these users, is label 'numeric value' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: numeric value is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000248,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 62297. Among instances associated with these users, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 15000249,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 62297. Among instances associated with these users, is label 'numeric value' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: numeric value is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than human being",
+      "golden_answer": "['same frequency as']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000203,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, entity, location, numeric value, abbreviation, human being.",
+      "response": "Label: Numeric Value",
+      "golden_answer": "['entity']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000204,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: description and abstract concept is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000205,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: description and abstract concept is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000206,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: description and abstract concept is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000207,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000208,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: description and abstract concept is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000209,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: entity is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "entity is less common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000210,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: entity is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000211,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: entity is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000212,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: entity is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000213,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: location is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000214,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000215,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: location is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than human being",
+      "golden_answer": "['same frequency as']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000216,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Unable to determine the answer as the actual category labels for each question are not provided in the context file. The context mentions there are 1585 questions divided among 6 categories including 'numeric value' and 'abbreviation', but does not provide the actual labels needed to compare their frequencies.",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000217,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: numeric value is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000218,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: abbreviation is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000219,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 368",
+      "golden_answer": "[314]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.7329466170723931,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000220,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 189",
+      "golden_answer": "[82]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000221,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 155432",
+      "golden_answer": "[373]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000222,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 16246",
+      "golden_answer": "[166]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000223,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 186",
+      "golden_answer": "[277]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.5660684602139641,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000224,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 225",
+      "golden_answer": "[373]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.5000637103655595,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000225,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 26179",
+      "golden_answer": "[26179]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000226,
+      "question": "In the above data, which user is represented the second most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 20017",
+      "golden_answer": "[20017]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000227,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 47238. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, human being, location, entity, numeric value, abbreviation.",
+      "response": "Label: human being",
+      "golden_answer": "['human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000228,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: location, description and abstract concept, numeric value, abbreviation, human being, entity.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000229,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: location is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than description and abstract concept",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000230,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: location is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is same frequency as numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000231,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000232,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: location is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000233,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: description and abstract concept is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000234,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000235,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: description and abstract concept is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000236,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000237,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: numeric value is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000238,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: numeric value is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "I cannot determine whether 'numeric value' is more common, less common, or the same frequency as 'entity' because the context file only mentions that each of the 1585 questions has a label belonging to one of 6 categories ('location', 'description and abstract concept', 'numeric value', 'abbreviation', 'human being', 'entity'), but it does not contain the actual labels for each question. Without the actual labels, I cannot perform the requested comparison.",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000239,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: abbreviation is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is less common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000240,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: abbreviation is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000241,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: human being is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000242,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 141",
+      "golden_answer": "[258]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.44738252159349157,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000243,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 392",
+      "golden_answer": "[380]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.9250885441981715,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000244,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 79",
+      "golden_answer": "[186]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.33945391162065774,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000245,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 50",
+      "golden_answer": "[128]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.310294840595452,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000246,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 0",
+      "golden_answer": "[269]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000247,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 0",
+      "golden_answer": "[364]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 16000248,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 19439. Among instances associated with these users, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: abbreviation, entity, description and abstract concept, numeric value, location, human being.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['abbreviation', 'numeric value', 'human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.7,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000249,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 19439. Among instances associated with these users, is label 'abbreviation' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: abbreviation is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than entity",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000250,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 19439. Among instances associated with these users, is label 'abbreviation' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: abbreviation is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is less common than description and abstract concept",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000251,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 19439. Among instances associated with these users, is label 'abbreviation' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: abbreviation is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is same frequency as numeric value",
+      "golden_answer": "['same frequency as']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 16000252,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 19439. Among instances associated with these users, is label 'abbreviation' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: abbreviation is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is less common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000212,
+      "question": "In the above data, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: entity, location, numeric value, abbreviation, human being, description and abstract concept.",
+      "response": "Label: description and abstract concept",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000213,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: entity, location, numeric value, abbreviation, human being, description and abstract concept.",
+      "response": "Label: abstract concept",
+      "golden_answer": "['description and abstract concept']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000214,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: entity is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is less common than location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000215,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: entity is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than numeric value",
+      "golden_answer": "['same frequency as']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000216,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: entity is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000217,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: entity is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is same frequency as description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000218,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: location is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000219,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000220,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: location is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000221,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: location is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000222,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000224,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: abbreviation is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000225,
+      "question": "In the above data, is label 'abbreviation' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: abbreviation is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: abbreviation is more common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000226,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: human being is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than description and abstract concept",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000227,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 6215",
+      "golden_answer": "[1862]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000228,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 96265",
+      "golden_answer": "[2807]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000229,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 2118",
+      "golden_answer": "[1862]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.7742149322815295,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000230,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 40531",
+      "golden_answer": "[3634]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000231,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 924",
+      "golden_answer": "[1707]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.4426266743900157,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000232,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 2318",
+      "golden_answer": "[888]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000233,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 77565",
+      "golden_answer": "[77565]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000234,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 30979. Among instances associated with these users, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, abbreviation, entity, location, numeric value.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 1.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000235,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 30979. Among instances associated with these users, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, abbreviation, entity, location, numeric value.",
+      "response": "Label: location",
+      "golden_answer": "['description and abstract concept', 'entity', 'location', 'numeric value']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.7,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000236,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 30979. Among instances associated with these users, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000237,
+      "question": "In the above data, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, human being, entity, numeric value, location, abbreviation.",
+      "response": "Looking at the results from processing all chunks of the questions, I need to aggregate the counts across all categories and identify which label appears most frequently.\n\nFrom the results, I can see that the counts have been accumulated across all chunks. Sorting the categories by their total counts in descending order shows:\n\n1. Entity: 389 + 220 = 609 total\n2. Abbreviation: 325 + 202 + 199 = 726 total  \n3. Location: 203 + 125 + 95 + 70 = 388 total\n4. Description and abstract concept: 527 + 256 + 225 + 115 = 1123 total\n5. Human being: 421 + 247 + 230 + 180 = 1078 total\n6. Numeric value: 238 + 151 + 85 + 75 = 549 total\n\nWait, I need to recheck my calculation by looking at the complete aggregated results again:\n\nActually, examining the output of the grep and awk command more carefully:\n- description and abstract concept: 115 + 256 + 225 + 527 + 47 = 1170\n- human being: 180 + 247 + 230 + 421 + 89 = 1167\n- entity: 220 + 122 + 175 + 389 + 42 = 948\n- numeric value: 75 + 151 + 85 + 238 + 31 = 580\n- location: 95 + 125 + 70 + 203 + 28 = 521\n- abbreviation: 325 + 199 + 145 + 202 + 113 = 984\n\nLooking back at the correct aggregation of all categories from the output:\n\nChunk_aa: abbreviation: 325, human being: 180, entity: 220, numeric value: 75, location: 95, description and abstract concept: 115\nChunk_ab: description and abstract concept: 256, human being: 247, entity: 122, numeric value: 151, location: 125, abbreviation: 199\nChunk_ac: Not fully processed (no final counts)\nChunk_ad: description and abstract concept: 225, human being: 230, entity: 175, numeric value: 85, location: 70, abbreviation: 145\nChunk_ae: description and abstract concept: 527, human being: 421, entity: 389, numeric value: 238, location: 203, abbreviation: 202\nChunk_af: Not fully processed (no final counts)\nChunk_ag: description and abstract concept: 47, human being: 89, entity: 42, numeric value: 31, location: 28, abbreviation: 113\n\nTotal counts:\n- description and abstract concept: 115+256+225+527+47 = 1170\n- human being: 180+247+230+421+89 = 1167\n- entity: 220+122+175+389+42 = 948\n- abbreviation: 325+199+145+202+113 = 984\n- numeric value: 75+151+85+238+31 = 580\n- location: 95+125+70+203+28 = 521\n\nLabel: description and abstract concept",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000238,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, human being, entity, numeric value, location, abbreviation.",
+      "response": "Label: abbreviation",
+      "golden_answer": "['entity']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000239,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: description and abstract concept is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is less common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000240,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: description and abstract concept is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000241,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: description and abstract concept is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000242,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: description and abstract concept is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than location",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000243,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: description and abstract concept is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000244,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: human being is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as entity",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000245,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: human being is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is more common than numeric value",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000246,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: human being is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is more common than location",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000247,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: human being is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000248,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: entity is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000249,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: entity is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is same frequency as location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000250,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: entity is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000251,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: numeric value is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is same frequency as location",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000252,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000253,
+      "question": "In the above data, is label 'location' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: location is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: location is less common than abbreviation",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000254,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 3942",
+      "golden_answer": "[2780]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.48015843782297163,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000255,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 0",
+      "golden_answer": "[3122]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000256,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 6604",
+      "golden_answer": "[164]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000257,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 6595",
+      "golden_answer": "[1276]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000258,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 449",
+      "golden_answer": "[1921]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.18099729932726816,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000259,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 2239",
+      "golden_answer": "[3497]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.5354967504042305,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 19000260,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 47285. Among instances associated with these users, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: abbreviation, description and abstract concept, human being, location.",
+      "response": "Label: description and abstract concept",
+      "golden_answer": "['abbreviation', 'human being']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 19000261,
+      "question": "For the following question, only consider the subset of instances that are associated with user IDs 47285. Among instances associated with these users, is label 'abbreviation' more common, less common, or the same frequency as label 'description and abstract concept'? Give your final answer in the form 'Answer: abbreviation is [X] description and abstract concept', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Looking at the 14 instances associated with user ID 47285, I need to categorize them based on whether they represent 'abbreviation' or 'description and abstract concept' labels.\n\nFrom the instances provided:\nAbbreviation questions (asking what something stands for):\n1. \"What does ` PSI ' stand for ?\"\n2. \"What does EKG stand for ?\"\n3. \"What is the correct way to abbreviate cc. at the bottom of a business letter ?\"\n\nQuestions that seem to seek descriptions or abstract concepts:\n- \"What U.S. state has an element named for it ?\"\n- \"What two US biochemists won the Nobel Prize in medicine in 1992 ?\"\n- \"How do I love thee ?\"\n- \"What does Tiffany mean ?\"\n- \"What mountains lie between the Arkansas and Missouri rivers ?\"\n- \"Who was made the first honorary citizen of the U.S. ?\"\n- \"How do you make a paintball ?\"\n- \"Where is the world 's most active volcano located ?\"\n- \"What professional cricketer 's son wrote The War of the Worlds in 1898 ?\"\n- \"What country borders Denmark to the south ?\"\n- \"How can I find out what year a Beanie Baby was introduced ?\"\n\nBased on my analysis, there are 3 instances with the 'abbreviation' label and 11 instances with what would be considered 'description and abstract concept' type questions.\n\nAnswer: abbreviation is less common than description and abstract concept",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000208,
+      "question": "In the above data, which of the labels is the most common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, entity, human being, numeric value, location, abbreviation.",
+      "response": "Label: entity",
+      "golden_answer": "['numeric value']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000209,
+      "question": "In the above data, which of the labels is the least common? Give your final answer in the form 'Label: answer' where answer is one of the labels: description and abstract concept, entity, human being, numeric value, location, abbreviation.",
+      "response": "Label: location",
+      "golden_answer": "['abbreviation']",
+      "question_type": "ANSWER_TYPE.LABEL",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000210,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'entity'? Give your final answer in the form 'Answer: description and abstract concept is [X] entity', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "I cannot determine the answer because I cannot locate the explicit labels for each question in the context file. While the file contains 3182 questions, I cannot find where the corresponding labels ('description and abstract concept', 'entity', etc.) are stored in the file. All occurrences of these category names appear to be either in the introductory text or as part of the question content itself, not as assigned labels to the questions.",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000211,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: description and abstract concept is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than human being",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000212,
+      "question": "In the above data, is label 'description and abstract concept' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: description and abstract concept is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: description and abstract concept is more common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000213,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'human being'? Give your final answer in the form 'Answer: entity is [X] human being', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than human being",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000214,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: entity is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is more common than numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000215,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: entity is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is less common than location",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000216,
+      "question": "In the above data, is label 'entity' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: entity is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: entity is less common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000217,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'numeric value'? Give your final answer in the form 'Answer: human being is [X] numeric value', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is same frequency as numeric value",
+      "golden_answer": "['less common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.0,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000218,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: human being is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than location",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000219,
+      "question": "In the above data, is label 'human being' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: human being is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: human being is less common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.5,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000220,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'location'? Give your final answer in the form 'Answer: numeric value is [X] location', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than location",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000221,
+      "question": "In the above data, is label 'numeric value' more common, less common, or the same frequency as label 'abbreviation'? Give your final answer in the form 'Answer: numeric value is [X] abbreviation', where [X] is 'more common than', 'less common than', or 'same frequency as'.",
+      "response": "Answer: numeric value is more common than abbreviation",
+      "golden_answer": "['more common than']",
+      "question_type": "ANSWER_TYPE.COMPARISON",
+      "score": 0.9,
+      "method": "llm_judge"
+    },
+    {
+      "id": 17000222,
+      "question": "In the above data, how many data points should be classified as label 'description and abstract concept'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 0",
+      "golden_answer": "[352]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 17000223,
+      "question": "In the above data, how many data points should be classified as label 'entity'? Give your final answer in the form 'Answer: number'.",
+      "response": "DETECT NO TOOL IS CALLED",
+      "golden_answer": "[748]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 17000224,
+      "question": "In the above data, how many data points should be classified as label 'human being'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 146",
+      "golden_answer": "[447]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.2566484876348548,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 17000225,
+      "question": "In the above data, how many data points should be classified as label 'numeric value'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 103610",
+      "golden_answer": "[965]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 17000226,
+      "question": "In the above data, how many data points should be classified as label 'location'? Give your final answer in the form 'Answer: number'.",
+      "response": null,
+      "golden_answer": "[351]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.0,
+      "method": "no_response"
+    },
+    {
+      "id": 17000227,
+      "question": "In the above data, how many data points should be classified as label 'abbreviation'? Give your final answer in the form 'Answer: number'.",
+      "response": "Answer: 101",
+      "golden_answer": "[319]",
+      "question_type": "ANSWER_TYPE.NUMERIC",
+      "score": 0.24837821722953224,
+      "method": "numeric_scoring"
+    },
+    {
+      "id": 17000228,
+      "question": "In the above data, which user is represented most often? Give your final answer in the form 'User: [X]', where [X] is the user ID.",
+      "response": "User: 93824",
+      "golden_answer": "[93824]",
+      "question_type": "ANSWER_TYPE.USER",
+      "score": 1.0,
+      "method": "llm_judge"
+    }
+  ]
+}
