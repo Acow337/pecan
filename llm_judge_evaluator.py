@@ -20,7 +20,7 @@ class LLMJudgeEvaluatorEnhanced:
         # 初始化OpenAI客户端（基于skyrl-agent配置）
         self.client = OpenAI(
             api_key=os.environ.get("OPENAI_API_KEY", "dummy_key"),
-            base_url="https://idealab.alibaba-inc.com/api/openai/v1"
+            base_url=""
         )
         self.model_name = "qwen3-coder-plus"
         

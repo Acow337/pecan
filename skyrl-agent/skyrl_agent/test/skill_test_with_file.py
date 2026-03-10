@@ -96,7 +96,7 @@ def main():
     print("=" * 80)
 
     # Check for API key
-    api_key = os.getenv("LLM_API_KEY","9780fdfc46913f648ec4254e41965a2f")
+    api_key = os.getenv("LLM_API_KEY","")
     if not api_key:
         print("Skipping agent demo (LLM_API_KEY not set)")
         print("\nTo run the full demo, set the LLM_API_KEY environment variable:")

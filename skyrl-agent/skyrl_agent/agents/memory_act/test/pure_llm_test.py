@@ -80,11 +80,11 @@ if __name__ == "__main__":
     backend_config = OpenAIBackendConfig(
         model_name="qwen3-coder-plus",
         # change this to your desired url and port
-        api_url="https://idealab.alibaba-inc.com/api/openai/v1",
+        api_url="",
         model_max_len=10000,
         )
     infer_engine = OpenAIBackend(infer_engine=None, cfg=backend_config)
-    client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"), base_url="https://idealab.alibaba-inc.com/api/openai/v1")
+    client = OpenAI(api_key=os.environ.get("OPENAI_API_KEY"), base_url="")
 
     for i in range(10):
 

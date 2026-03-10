@@ -23,10 +23,10 @@ from openhands.tools.terminal import TerminalTool
 logger = get_logger(__name__)
 
 # Configure LLM
-api_key = os.getenv("LLM_API_KEY","9780fdfc46913f648ec4254e41965a2f")
+api_key = os.getenv("LLM_API_KEY","")
 assert api_key is not None, "LLM_API_KEY environment variable is not set."
 model = os.getenv("LLM_MODEL", "openai/qwen3-coder-plus")
-base_url = os.getenv("LLM_BASE_URL","https://idealab.alibaba-inc.com/api/openai/v1/")
+base_url = os.getenv("LLM_BASE_URL","")
 llm = LLM(
     usage_id="agent",
     model=model,

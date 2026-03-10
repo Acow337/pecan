@@ -3,8 +3,8 @@ from openai import OpenAI
 
 
 client = OpenAI(
-    api_key="9780fdfc46913f648ec4254e41965a2f",
-    base_url="https://idealab.alibaba-inc.com/api/openai/v1"
+    api_key="",
+    base_url=""
 )
 
 completion = client.chat.completions.create(
