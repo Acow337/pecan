@@ -1,10 +1,8 @@
-# LongContext-Agent (PECAN)
+# PECAN (Plan-Guided External Context Navigation)
 
 PECAN (Plan-Guided External Context Navigation) is an interpretable and reproducible framework for long-context QA.
 
 In this repository, PECAN is implemented as a **two-stage agent workflow** for ultra-long contexts (8K to 1M+ tokens): keep context as an external file, then navigate it with tools step by step.
-
-> Full slides and figures: `PECAN.html`
 
 ## What PECAN Does
 
@@ -86,7 +84,7 @@ PYTHONPATH=$(pwd) ./.venv312/bin/python skyrl_agent/agents/evals/test.py
 5. Run answer stage (`tools=["bash","llm_query","finish"]`)
 6. Save traces and scores
 
-## Experimental Results (from `PECAN.html`)
+## Experimental Results
 
 ### Setup
 
@@ -126,6 +124,3 @@ PYTHONPATH=$(pwd) ./.venv312/bin/python skyrl_agent/agents/evals/test.py
   - `trajectory_plan_*.jsonl`
   - `trajectory_answer_*.jsonl`
 
-## Notes
-
-For full visual examples, benchmark framing (OOLONG), and detailed narrative, see `PECAN.html`.
