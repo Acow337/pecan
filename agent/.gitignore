@@ -1,0 +1,15 @@
+__pycache__/
+*.txt
+*.pyc
+outputs/*
+**/*.egg-info/
+*.py[cod]
+*.pyo
+.venv
+.venv312/
+.venv-test/
+.pytest_cache/
+.DS_Store
+*.log
+*.wandb
+tinker_output*
