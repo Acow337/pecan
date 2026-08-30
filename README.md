@@ -34,14 +34,16 @@ Typical tools: `bash`, `llm_query`, `finish`
 ## Repository Map
 
 - PECAN runtime core:
-  - `agent/skyrl_agent/agents/runtime/pecan/pecan_agent.py`
-  - `agent/skyrl_agent/agents/runtime/pecan/pecan_answer_agent.py`
-  - `agent/skyrl_agent/agents/runtime/pecan/pecan_runner.py`
-  - `agent/skyrl_agent/agents/runtime/pecan/messages.py`
+  - `skyrl-agent/skyrl_agent/agents/pecan/pecan_agent.py`
+  - `skyrl-agent/skyrl_agent/agents/pecan/pecan_answer_agent.py`
+  - `skyrl-agent/skyrl_agent/agents/pecan/pecan_runner.py`
+  - `skyrl-agent/skyrl_agent/agents/pecan/messages.py`
+- Backward-compatible legacy import path:
+  - `skyrl-agent/skyrl_agent/agents/memory_act/`
 - Runtime registration:
-  - `agent/skyrl_agent/agents/runtime/mapping.py`
+  - `skyrl-agent/skyrl_agent/agents/mapping.py`
 - Evaluation entry used in this repo:
-  - `agent/skyrl_agent/agents/evals/test.py`
+  - `skyrl-agent/skyrl_agent/agents/pecan/test/`
 
 PECAN is wired through:
 
@@ -50,15 +52,15 @@ PECAN is wired through:
 
 with:
 
-- `skyrl_agent.agents.runtime.pecan.PecanReActAgent`
-- `skyrl_agent.agents.runtime.pecan.PecanReActTrajectory`
+- `skyrl_agent.agents.pecan.PecanReActAgent`
+- `skyrl_agent.agents.pecan.PecanReActTrajectory`
 
 ## Quick Start
 
 ### 1) Enter the runnable project root
 
 ```bash
-cd agent
+cd skyrl-agent
 ```
 
 ### 2) Set API key
@@ -70,16 +72,16 @@ export OPENAI_API_KEY="<your_key>"
 ### 3) Run evaluation entry
 
 ```bash
-PYTHONPATH=$(pwd) ./.venv312/bin/python skyrl_agent/agents/evals/test.py
+PYTHONPATH=$(pwd) ./.venv312/bin/python skyrl_agent/agents/pecan/test/pecan_agent_bench_test.py
 ```
 
 ## Evaluation Pipeline (`test.py`)
 
-`agent/skyrl_agent/agents/evals/test.py` currently does:
+`skyrl-agent/skyrl_agent/agents/pecan/test/pecan_agent_bench_test.py` currently does:
 
 1. Load `oolongbench/oolong-synth` validation set
 2. Filter `trec_coarse` subset by context length
-3. Write each sample’s long context to `agent/workspace/context.txt`
+3. Write each sample’s long context to `skyrl-agent/workspace/context.txt`
 4. Run plan stage (`tools=["bash","finish"]`)
 5. Run answer stage (`tools=["bash","llm_query","finish"]`)
 6. Save traces and scores
@@ -117,10 +119,9 @@ PYTHONPATH=$(pwd) ./.venv312/bin/python skyrl_agent/agents/evals/test.py
 
 ## Outputs
 
-- Workspace: `agent/workspace/`
+- Workspace: `skyrl-agent/workspace/`
   - `context.txt`
-- Result artifacts: `agent/outputs/`
+- Result artifacts: `skyrl-agent/outputs/`
   - `result_*.csv`
   - `trajectory_plan_*.jsonl`
   - `trajectory_answer_*.jsonl`
-

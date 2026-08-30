@@ -13,9 +13,9 @@ import shutil
 from skyrl_agent.config.configuration_utils import TrajectoryConfig
 from skyrl_agent.dispatcher.async_utils import call_sync_from_async
 from skyrl_agent.functional.function_calling import convert_fncall_messages_to_non_fncall_messages
-from skyrl_agent.agents.memory_act.memoryact_agent import MemoryReActAgent
-from skyrl_agent.agents.memory_act.api_memoryact_agent import APIMemoryReActAgent
-from skyrl_agent.agents.memory_act.mem_answer_agent import MemoryAnswerAgent
+from skyrl_agent.agents.pecan.pecan_agent import PecanReActAgent
+from skyrl_agent.agents.pecan.api_pecan_agent import APIPecanReActAgent
+from skyrl_agent.agents.pecan.pecan_answer_agent import PecanAnswerAgent
 from skyrl_agent.tools.plan_prompt import *
 
 from skyrl_agent.tasks.memory.utils import MemoryReactTask

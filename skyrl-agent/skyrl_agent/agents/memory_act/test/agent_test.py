@@ -9,7 +9,7 @@ import pandas as pd
 from skyrl_agent.config.configuration_utils import TrajectoryConfig
 from skyrl_agent.dispatcher.async_utils import call_sync_from_async
 from skyrl_agent.functional.function_calling import convert_fncall_messages_to_non_fncall_messages
-from skyrl_agent.agents.memory_act.memoryact_agent import MemoryReActAgent
+from skyrl_agent.agents.pecan.pecan_agent import PecanReActAgent
 
 if __name__ == "__main__":
     # Example usage for testing
@@ -22,7 +22,7 @@ if __name__ == "__main__":
     model_name = "gpt-4o-2024-11-20"
     tokenizer = AutoTokenizer.from_pretrained(model_name)
 
-    # read data 
+    # read data
     df = pd.read_parquet('/Users/jinyuzhou/Desktop/dev/SkyRL/skyrl-agent/MEM_DATA_DIR/ruler_hotpotqa_train_32k_skyagent.parquet')
     data = {
             "instance": df.iloc[0],
@@ -44,7 +44,7 @@ if __name__ == "__main__":
         qwen3_enable_thinking=True,
         tools=["grep", "glob", "file_editor", "next_chunk"],
         max_iterations=20,
-        agent_cls="skyrl_agent.agents.memory_act.MemoryReActAgent", 
+        agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",
     )
 
     backend_config = OpenAIBackendConfig(
@@ -59,7 +59,7 @@ if __name__ == "__main__":
 
     # Create the ReAct agent
     # Test for with tools
-    agent = MemoryReActAgent(
+    agent = PecanReActAgent(
         traj_config=traj_config,
         infer_engine=infer_engine,
         tokenizer=tokenizer,

@@ -9,9 +9,9 @@ import pandas as pd
 from skyrl_agent.config.configuration_utils import TrajectoryConfig
 from skyrl_agent.dispatcher.async_utils import call_sync_from_async
 from skyrl_agent.functional.function_calling import convert_fncall_messages_to_non_fncall_messages
-from skyrl_agent.agents.memory_act.memoryact_agent import MemoryReActAgent
-from skyrl_agent.agents.memory_act.api_memoryact_agent import APIMemoryReActAgent
-from skyrl_agent.agents.memory_act.mem_answer_agent import MemoryAnswerAgent
+from skyrl_agent.agents.pecan.pecan_agent import PecanReActAgent
+from skyrl_agent.agents.pecan.api_pecan_agent import APIPecanReActAgent
+from skyrl_agent.agents.pecan.pecan_answer_agent import PecanAnswerAgent
 from skyrl_agent.tools.prompt import *
 
 from skyrl_agent.tasks.memory.utils import MemoryReactTask
@@ -50,7 +50,7 @@ if __name__ == "__main__":
         qwen3_enable_thinking=True,
         tools=["line_search_txt", "list_txt", "edit_txt", "range_search_txt" ,"next_chunk" ,"finish", "edit_vector", "list_collection","search_vector","check_collection"],
         max_iterations=100,
-        agent_cls="skyrl_agent.agents.memory_act.MemoryReActAgent",  # Use ReActAgent for testing
+        agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",  # Use PECAN agent for testing
     )
 
     """
@@ -74,7 +74,7 @@ if __name__ == "__main__":
 
     # Create the ReAct agent
     # Test for with tools
-    agent = APIMemoryReActAgent(
+    agent = APIPecanReActAgent(
         traj_config=traj_config,
         infer_engine=infer_engine,
         tokenizer=tokenizer,
@@ -121,10 +121,10 @@ if __name__ == "__main__":
         qwen3_enable_thinking=True,
         tools=["line_search_txt", "list_txt", "range_search_txt", "edit_txt" ,"finish", "list_collection","search_vector","check_collection"],
         max_iterations=100,
-        agent_cls="skyrl_agent.agents.memory_act.MemoryReActAgent",  # Use ReActAgent for testing
+        agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",  # Use PECAN agent for testing
     )
 
-    answer_agent = MemoryAnswerAgent(
+    answer_agent = PecanAnswerAgent(
         traj_config=answer_traj_config,
         infer_engine=infer_engine,
         tokenizer=tokenizer,

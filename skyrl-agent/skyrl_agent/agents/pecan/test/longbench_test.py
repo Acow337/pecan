@@ -1,0 +1,214 @@
+import json
+import copy
+from typing import Any, List, Dict
+from collections import defaultdict
+from uuid import uuid4
+import traceback
+import pandas as pd
+from datasets import load_dataset
+from pathlib import Path
+import shutil
+
+from skyrl_agent.config.configuration_utils import TrajectoryConfig
+from skyrl_agent.dispatcher.async_utils import call_sync_from_async
+from skyrl_agent.functional.function_calling import convert_fncall_messages_to_non_fncall_messages
+from skyrl_agent.agents.pecan.pecan_agent import PecanReActAgent
+from skyrl_agent.agents.pecan.api_pecan_agent import APIPecanReActAgent
+from skyrl_agent.agents.pecan.pecan_answer_agent import PecanAnswerAgent
+from skyrl_agent.tools.plan_prompt import *
+
+from skyrl_agent.tasks.memory.utils import MemoryReactTask
+
+from loguru import logger
+
+logger.add("result_longbench.log", level="INFO",
+           filter=lambda r: r["extra"].get("chan") == "result", format="{message}")
+logger.add("answer_longbench.log", level="INFO",
+           filter=lambda r: r["extra"].get("chan") == "answer", format="{message}")
+
+result_logger = logger.bind(chan="result")
+answer_logger = logger.bind(chan="answer")
+
+from skyrl_agent.tools.plan_prompt import *
+
+import os
+
+# ['_id', 'domain', 'sub_domain', 'difficulty', 'length', 'question', 'choice_A', 'choice_B', 'choice_C', 'choice_D', 'answer', 'context']
+
+IS_PLAN = True
+
+# 例：指定输出目录（改成你自己的路径）
+out_dir = r"/Users/jinyuzhou/Desktop/dev/SkyRL/skyrl-agent/workspace/name_3_4"
+# os.makedirs(out_dir, exist_ok=True)
+
+rows = []
+
+def clean():
+    workspace = Path("/Users/jinyuzhou/Desktop/dev/SkyRL/skyrl-agent/workspace")
+    keep_name = "context.txt"
+
+    for p in workspace.iterdir():
+        if p.name == keep_name:
+            continue
+
+        if p.is_dir():
+            shutil.rmtree(p)   # 删除文件夹及其内容
+        else:
+            p.unlink()         # 删除文件/软链接
+
+
+
+if __name__ == "__main__":
+    # Example usage for testing
+    from skyrl_agent.config.configuration_utils import TrajectoryConfig
+    from skyrl_agent.integrations.openai import OpenAIBackend, OpenAIBackendConfig
+    from transformers import AutoTokenizer
+    import asyncio
+
+    # Load tokenizer and model
+    model_name = "Qwen/Qwen2.5-1.5B-Instruct"
+    tokenizer = AutoTokenizer.from_pretrained(model_name)
+    # tokenizer = None
+    # ds = load_dataset("oolongbench/oolong-real", "toy_dnd")
+    ds = load_dataset("zai-org/LongBench-v2")
+    # ds = ds["test"]
+    ds = ds["train"].filter(lambda x: x["sub_domain"] == "Code repo QA")
+
+    dataset_name="long-bench"
+
+# ['_id', 'domain', 'sub_domain', 'difficulty', 'length', 'question', 'choice_A', 'choice_B', 'choice_C', 'choice_D', 'answer', 'context']
+
+    for i in range(1,len(ds)):
+        data = ds[i]
+        instance_id: str = data["_id"]
+        # question_type = data["question_type"]
+        question_type = data["sub_domain"]
+        question =  data["question"]
+        answer =  data["answer"]
+        context = data["context"]
+        context_len = data["length"]
+        choice_A = data["choice_A"]
+        choice_B = data["choice_B"]
+        choice_C = data["choice_C"]
+        choice_D = data["choice_D"]
+        difficulty = data["difficulty"]
+        instance = data
+
+        question = (
+            f"{question}\n"
+            f"A. {choice_A}\n"
+            f"B. {choice_B}\n"
+            f"C. {choice_C}\n"
+            f"D. {choice_D}\n"
+            "Please answer in the format “Answer: X”, where X should be one of the answer choices."
+)
+
+        backend_config = OpenAIBackendConfig(
+            model_name="qwen3-coder-plus",
+            # change this to your desired url and port
+            api_url="https://idealab.alibaba-inc.com/api/openai",
+            model_max_len=10000,
+        )
+
+        # TODO: model_name need not be in config
+        infer_engine = OpenAIBackend(infer_engine=None, cfg=backend_config)
+
+        plan_traj_config = TrajectoryConfig(
+            instance_id=instance_id,
+            trajectory_id="answer_trajectory",
+            sampling_params={
+                "temperature": 0.7,
+                "top_p": 0.95,
+                "max_tokens": 2048,
+            },
+            max_prompt_length=12048,
+            qwen3_enable_thinking=True,
+            tools=["bash","finish"],
+            max_iterations=100,
+            agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",  # Use PECAN agent for testing
+        )
+
+        plan_agent = PecanAnswerAgent(
+            traj_config=plan_traj_config,
+            infer_engine=infer_engine,
+            tokenizer=tokenizer,
+        )
+
+        path = Path("/Users/jinyuzhou/Desktop/dev/SkyRL/skyrl-agent/workspace/name_3_4/context.txt")
+        path.parent.mkdir(parents=True, exist_ok=True)  # 确保目录存在
+        path.write_text(context, encoding="utf-8")
+
+        #note = "Notice that the label of each question is implicit, So you should calculate every lable of each question in the context.txt file then answer the question."
+        plan_instruction = [
+            {"content": X_PLAN_WITHOUT_LLM, "role": "system"},
+            {
+                "content": f"The question is: {question}. Based on the context file and the question, Please make a concise plan for the question with 'bash' and 'llm_query' tool. IMPORTANT: you should create a plan and answer the plan with the finish tool.\n" ,
+                "role": "user",
+            },
+        ]
+
+        print(f"=============question {i}=============")
+        print(question)
+        
+        try:
+            finish_reason, plan_result = asyncio.run(plan_agent.run(plan_instruction,instance=instance))
+        except Exception as e:
+            finish_reason = "ERROR HAPPENED"
+            answer_error = traceback.format_exc()
+            result_logger.exception(f"[answer error] id={instance_id}")
+            plan_result = f"[ANSWER_ERROR in plan] {type(e).__name__}: {e}"
+
+        print("=============plan_result=============")
+        print(plan_result)
+
+        answer_traj_config = TrajectoryConfig(
+            instance_id=instance_id,
+            trajectory_id="answer_trajectory",
+            sampling_params={
+                "temperature": 0.7,
+                "top_p": 0.95,
+                "max_tokens": 2048,
+            },
+            max_prompt_length=12048,
+            qwen3_enable_thinking=True,
+            tools=["bash","llm_query","finish"],
+            max_iterations=100,
+            agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",  # Use PECAN agent for testing
+        )
+
+        answer_agent = PecanAnswerAgent(
+            traj_config=answer_traj_config,
+            infer_engine=infer_engine,
+            tokenizer=tokenizer,
+        )
+
+        answer_instruction = [
+            {"content": BASH_EXECUTOR_LAST.format(plan=plan_result), "role": "system"},
+            {
+                "content": f"please answer the question: {question}",
+                "role": "user",
+            },
+        ]
+
+        try:
+            finish_reason, answer_result = asyncio.run(answer_agent.run(answer_instruction,instance=instance))
+        except Exception as e:
+            finish_reason = "ERROR HAPPENED"
+            answer_error = traceback.format_exc()
+            result_logger.exception(f"[answer error] id={instance_id}")
+            answer_result = f"[ANSWER_ERROR in answer] {type(e).__name__}: {e}"
+
+        clean()
+
+        print("=============answer_result=============")
+        print(answer_result)
+        print("=============golden answer=============")
+        print(answer)
+
+        row = {"id": instance_id, "question": question, "response": answer_result, "golden_answer": answer, "question_type": question_type, "context_len": context_len, "plan_result": plan_result}
+        rows.append(row)
+        answer_logger.info(row)
+        result_logger.info(f"{row}")
+
+    res_df = pd.DataFrame(rows, columns=["id", "question", "response", "golden_answer","question_type","context_len","plan_result"])
+    res_df.to_csv(f"/Users/jinyuzhou/Desktop/dev/SkyRL/skyrl-agent/eval_result/{dataset_name}_small.csv", index=False, encoding="utf-8-sig")

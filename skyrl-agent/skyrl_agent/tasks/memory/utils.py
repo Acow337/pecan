@@ -6,8 +6,6 @@ import asyncio
 from skyrl_agent.tasks.base import BaseTask
 from skyrl_agent.dispatcher.async_utils import call_sync_from_async
 
-from skyrl_agent.agents.memory_act.mem_answer_agent import MemoryAnswerAgent 
-
 """
 instruction -> 写prompt
 """
@@ -15,7 +13,7 @@ instruction -> 写prompt
 
 
 def _get_memory_workspace_dir_name(instance: pd.Series, dataset: str) -> str:
-    return "/workspace/" + f'{instance['data_source']}__{instance['instance_id']}'.replace("/", "__")
+    return "/workspace/" + f"{instance['data_source']}__{instance['instance_id']}".replace("/", "__")
 
 from typing import Dict, Any
 import asyncio
@@ -97,5 +95,3 @@ if __name__ == "__main__":
     ground_truth = "1"
     instance = {"reward_model": {"ground_truth": ground_truth}, "extra_info": {}}
     print(asyncio.run(MemoryReactTask.evaluate_result(solution_str, instance, "math", 0, 0)))
-
-

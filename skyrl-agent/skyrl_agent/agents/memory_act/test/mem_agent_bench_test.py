@@ -12,9 +12,9 @@ from datasets import load_dataset,concatenate_datasets
 from skyrl_agent.config.configuration_utils import TrajectoryConfig
 from skyrl_agent.dispatcher.async_utils import call_sync_from_async
 from skyrl_agent.functional.function_calling import convert_fncall_messages_to_non_fncall_messages
-from skyrl_agent.agents.memory_act.memoryact_agent import MemoryReActAgent
-from skyrl_agent.agents.memory_act.api_memoryact_agent import APIMemoryReActAgent
-from skyrl_agent.agents.memory_act.mem_answer_agent import MemoryAnswerAgent
+from skyrl_agent.agents.pecan.pecan_agent import PecanReActAgent
+from skyrl_agent.agents.pecan.api_pecan_agent import APIPecanReActAgent
+from skyrl_agent.agents.pecan.pecan_answer_agent import PecanAnswerAgent
 from skyrl_agent.tools.plan_prompt import *
 
 from skyrl_agent.tasks.memory.utils import MemoryReactTask
@@ -149,10 +149,10 @@ if __name__ == "__main__":
                 qwen3_enable_thinking=True,
                 tools=["bash","finish"],
                 max_iterations=50,
-                agent_cls="skyrl_agent.agents.memory_act.MemoryReActAgent",  # Use ReActAgent for testing
+                agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",  # Use PECAN agent for testing
             )
 
-            plan_agent = MemoryAnswerAgent(
+            plan_agent = PecanAnswerAgent(
                 traj_config=plan_traj_config,
                 infer_engine=infer_engine,
                 tokenizer=tokenizer,
@@ -197,10 +197,10 @@ if __name__ == "__main__":
                 qwen3_enable_thinking=True,
                 tools=["bash","llm_query","finish"],
                 max_iterations=100,
-                agent_cls="skyrl_agent.agents.memory_act.MemoryReActAgent",  # Use ReActAgent for testing
+                agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",  # Use PECAN agent for testing
             )
 
-            answer_agent = MemoryAnswerAgent(
+            answer_agent = PecanAnswerAgent(
                 traj_config=answer_traj_config,
                 infer_engine=infer_engine,
                 tokenizer=tokenizer,

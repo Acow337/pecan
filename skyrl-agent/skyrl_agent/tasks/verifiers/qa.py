@@ -21,7 +21,7 @@ import json
 import asyncio
 
 from skyrl_agent.tools.prompt import ANSWER_MEMORY_SYSTEM_PROMPT
-from skyrl_agent.agents.memory_act.mem_answer_agent import MemoryAnswerAgent
+from skyrl_agent.agents.pecan.pecan_answer_agent import PecanAnswerAgent
 from skyrl_agent.config.configuration_utils import TrajectoryConfig
 from skyrl_agent.integrations.openai import OpenAIBackend, OpenAIBackendConfig
 from transformers import AutoTokenizer
@@ -104,7 +104,7 @@ answer_traj_config = TrajectoryConfig(
         qwen3_enable_thinking=True,
         tools=["grep", "glob", "finish"],
         max_iterations=100,
-        agent_cls="skyrl_agent.agents.memory_act.MemoryReActAgent",  # Use ReActAgent for testing
+        agent_cls="skyrl_agent.agents.pecan.PecanReActAgent",  # Use PECAN agent for testing
 )
 
 backend_config = OpenAIBackendConfig(
@@ -328,7 +328,7 @@ def compute_score_ruler(solution_str, ground_truth, question):
 # TODO Test it
 def compute_score_memory_by_batch(ground_truths, questions):
     """The scoring function for LLM"""
-    answer_agent = MemoryAnswerAgent(
+    answer_agent = PecanAnswerAgent(
         traj_config=answer_traj_config,
         infer_engine=infer_engine,
         tokenizer=tokenizer,
