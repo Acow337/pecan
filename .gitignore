@@ -22,3 +22,6 @@ agent/__pycache__/
 agent/outputs/*
 agent/log/*
 agent/workspace/*
+
+# pecan_lite run outputs (results, transcripts)
+runs/

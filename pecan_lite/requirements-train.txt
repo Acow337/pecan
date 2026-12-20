@@ -1,0 +1,13 @@
+# Single-GPU A100 40GB serving and LoRA SFT / GRPO stack (for tasks T7-T12).
+# Install PyTorch matching your machine's CUDA version first, then install this file.
+-r requirements.txt
+
+vllm>=0.8
+transformers>=4.51
+peft>=0.14
+trl>=0.17
+accelerate>=1.2
+bitsandbytes>=0.45
+
+# Optional single-GPU accelerator (install separately if desired, matching torch/CUDA):
+# unsloth

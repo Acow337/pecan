@@ -1,0 +1,4 @@
+# Minimal dependencies to run pecan_lite (evaluation, synth, headroom, RFT export).
+openai>=1.30
+datasets>=2.19
+python-dateutil>=2.8
